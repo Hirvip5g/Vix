@@ -4286,7 +4286,7 @@
                             "title": "Vélez Sarsfield vs Independiente",
                             "league": "Liga Profesional",
                             "code": "AR",
-                            "time": "2026-11-28T18:00:00-05:00",
+                            "time": "2026-11-28 18:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 55,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/0s4yb31769677147.jpg",
@@ -4296,8 +4296,8 @@
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11.png",
                             "imageMode": "banner",
-                            "duration": 130,
-                            "extraTime": 0,
+                            "duration": 140,
+                            "extraTime": 30,
                             "status": "",
                             "note": "",
                             "servers": [
@@ -6126,13 +6126,13 @@
                             "time": "2026-11-29T18:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 149,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/69daqt1759233425.jpg",
                             "logo": "",
                             "homeTeam": "Detroit Pistons",
                             "awayTeam": "Orlando Magic",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -6152,7 +6152,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2601957-detroit-pistons-vs-orlando-magic"
                         },
                         {
                             "title": "Portland Trail Blazers vs New Orleans Pelicans",
@@ -6233,13 +6234,13 @@
                             "time": "2026-11-29T20:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 163,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/jyacn61759234422.jpg",
                             "logo": "",
                             "homeTeam": "Golden State Warriors",
                             "awayTeam": "Los Angeles Clippers",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -6269,7 +6270,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2601959-golden-state-warriors-vs-los-angeles-clippers"
                         },
                         {
                             "title": "Sacramento Kings vs Minnesota Timberwolves",
@@ -7644,13 +7646,13 @@
                             "time": "2026-11-29 17:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 144,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/f506ns1760900163.jpg",
                             "logo": "",
                             "homeTeam": "Boston Bruins",
                             "awayTeam": "Vancouver Canucks",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 160,
                             "extraTime": 0,
                             "status": "",
@@ -7670,7 +7672,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2591913-boston-bruins-vs-vancouver-canucks"
                         },
                         {
                             "title": "Chicago Blackhawks vs Minnesota Wild",
@@ -7679,13 +7682,13 @@
                             "time": "2026-11-29T14:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 122,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/sfmthl1760901231.jpg",
                             "logo": "",
                             "homeTeam": "Chicago Blackhawks",
                             "awayTeam": "Minnesota Wild",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 160,
                             "extraTime": 0,
                             "status": "",
@@ -7705,7 +7708,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2591912-chicago-blackhawks-vs-minnesota-wild"
                         }
                     ],
                     "flagCode": "",
@@ -7715,5 +7719,5 @@
             ]
         }
     ],
-    "updated": "2026-11-28 16:22:18"
+    "updated": "2026-11-28 20:19:35"
 }
