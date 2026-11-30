@@ -434,69 +434,6 @@
                     "background": "https://raw.githubusercontent.com/Hirvip5g/Vix/main/assets/ligas_fm/ligamx.jpg",
                     "events": [
                         {
-                            "title": "Guadalajara vs Pachuca",
-                            "league": "Liga MX",
-                            "code": "LIGAMX",
-                            "time": "2026-11-29T20:07:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 48,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/r4cfqs1657031300.jpg",
-                            "logo": "",
-                            "homeTeam": "Guadalajara",
-                            "awayTeam": "Pachuca",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/234.png",
-                            "imageMode": "banner",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "Prime Video",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Damazon1",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "Telemundo",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Dtelemundo",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "Telemundo HD",
-                                    "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_telemundo/dash/viya_telemundo.mpd",
-                                    "type": "clearkey",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://r2.thesportsdb.com/images/media/channel/logo/mq2tu41660762188.png",
-                                    "clearkey": {
-                                        "keyId": "a0954e4858cc2c0e7e4c85cc57ccb5d3",
-                                        "key": "fef591636b2732d9624bdfd624dddcc5"
-                                    },
-                                    "referer": "https://www.telemundo.com/",
-                                    "origin": "https://www.telemundo.com",
-                                    "userAgent": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2631055-cd-guadalajara-vs-pachuca"
-                        },
-                        {
                             "title": "Cruz Azul vs León",
                             "league": "Liga MX",
                             "code": "LIGAMX",
@@ -1617,58 +1554,6 @@
                     "background": "",
                     "events": [
                         {
-                            "title": "Puerto Rico vs Uruguay",
-                            "league": "FIBA Copa Mundial",
-                            "code": "FIBA",
-                            "time": "2026-11-29T19:10:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 47,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Puerto Rico",
-                            "awayTeam": "Uruguay",
-                            "homeLogo": "",
-                            "awayLogo": "https://flagcdn.com/w320/uy.png",
-                            "imageMode": "",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "DSports 2",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Ddsports2",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "DSPORTS 2 HD HD",
-                                    "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
-                                    "type": "clearkey",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://d18o29lhcg4kda.cloudfront.net/fit-in/1440x1080/Y2gwMTAwMDAwMDAwMTI4X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_1440x1080.png",
-                                    "clearkey": {
-                                        "keyId": "03f12d6a3dbfd3a6fa7dd7f6417e0c11",
-                                        "key": "ea07b87acdf2e45be824cde4a1cf3504"
-                                    },
-                                    "referer": "https://www.primevideo.com/",
-                                    "origin": "",
-                                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0"
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
                             "title": "Chile vs República Dominicana",
                             "league": "FIBA Copa Mundial",
                             "code": "FIBA",
@@ -2214,5 +2099,5 @@
             ]
         }
     ],
-    "updated": "2026-11-29 21:31:17"
+    "updated": "2026-11-29 22:29:14"
 }
