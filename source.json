@@ -239,29 +239,29 @@
         "url": "https://www.thesportsdb.com/league/4510-taca-de-portugal",
         "aliases": ["Taca de Portugal"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "Copa de Alemania": {
+        "url": "https://www.thesportsdb.com/league/4485-dfb-pokal",
+        "aliases": ["DFB-Pokal"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "Copa Italia": {
+        "url": "https://www.thesportsdb.com/league/4506-coppa-italia",
+        "aliases": ["Coppa Italia"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "CONCACAF Campeonato Femenino": {
+        "url": "https://www.thesportsdb.com/league/5841-womens-world-cup-qualifying-concacaf",
+        "aliases": ["Womens World Cup Qualifying CONCACAF"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "Liga Colombia": {
+        "url": "https://www.thesportsdb.com/league/4497-colombian-liga-dimayor",
+        "aliases": ["Colombian Liga DIMAYOR"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "Copa del Caribe": {
+        "url": "https://www.thesportsdb.com/league/5700-concacaf-caribbean-cup",
+        "aliases": ["CONCACAF Caribbean Cup"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "FIBA Copa Mundial": {
+        "url": "https://www.thesportsdb.com/league/4549-fiba-basketball-world-cup",
+        "aliases": ["FIBA Basketball World Cup"]
     },
     "demo": {
         "url": "demo",
