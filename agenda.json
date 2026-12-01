@@ -123,7 +123,7 @@
                 },
                 {
                     "name": "Copa de Alemania",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/tlczpm1780941454.png",
                     "image": "",
                     "background": "",
                     "events": [
@@ -229,7 +229,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2625641-stuttgart-vs-dynamo-dresden"
                         },
                         {
                             "title": "Bayern München vs Hertha BSC",
@@ -281,7 +282,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2625637-bayern-munich-vs-hertha"
                         },
                         {
                             "title": "Borussia Mönchengladbach vs Darmstadt 98",
@@ -333,7 +335,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2625638-borussia-m%c3%b6nchengladbach-vs-darmstadt"
                         }
                     ],
                     "flagCode": "",
@@ -501,7 +504,7 @@
                 },
                 {
                     "name": "Copa Italia",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/hrm1vo1692679408.png",
                     "image": "",
                     "background": "",
                     "events": [
@@ -555,7 +558,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2605682-inter-milan-vs-genoa"
                         }
                     ],
                     "flagCode": "",
@@ -611,7 +615,7 @@
                 },
                 {
                     "name": "CONCACAF Campeonato Femenino",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/9v7vdo1772526483.png",
                     "image": "",
                     "background": "",
                     "events": [
@@ -692,7 +696,7 @@
                 },
                 {
                     "name": "Liga Colombia",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/sdz1351580833297.png",
                     "image": "",
                     "background": "https://raw.githubusercontent.com/Hirvip5g/Vix/main/assets/ligas_fm/ligaco.jpg",
                     "events": [
@@ -703,13 +707,13 @@
                             "time": "2026-12-01T18:20:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 37,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/3gdfmm1675412594.jpg",
                             "logo": "",
                             "homeTeam": "Atlético Bucaramanga",
                             "awayTeam": "Deportivo Cali",
                             "homeLogo": "",
                             "awayLogo": "",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -753,7 +757,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2630938-atl%c3%a9tico-bucaramanga-vs-deportivo-cali"
                         },
                         {
                             "title": "América de Cali vs Millonarios",
@@ -762,13 +767,13 @@
                             "time": "2026-12-01T20:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 45,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/a8noks1769692221.jpg",
                             "logo": "",
                             "homeTeam": "América de Cali",
                             "awayTeam": "Millonarios",
                             "homeLogo": "",
                             "awayLogo": "",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -802,7 +807,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2630939-am%c3%a9rica-de-cali-vs-millonarios"
                         }
                     ],
                     "flagCode": "",
@@ -811,7 +817,7 @@
                 },
                 {
                     "name": "Copa del Caribe",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/n4c7mx1758866004.png",
                     "image": "",
                     "background": "",
                     "events": [
@@ -848,7 +854,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2558751-portmore-united-vs-mount-pleasant"
                         }
                     ],
                     "flagCode": "",
@@ -1455,7 +1462,7 @@
                 },
                 {
                     "name": "FIBA Copa Mundial",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/x45gjq1764423537.png",
                     "image": "",
                     "background": "",
                     "events": [
@@ -1518,13 +1525,13 @@
                             "time": "2026-11-30T18:10:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 13,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/srqbf51787852185.jpg",
                             "logo": "",
                             "homeTeam": "Brasil",
                             "awayTeam": "México",
                             "homeLogo": "https://flagcdn.com/w320/br.png",
                             "awayLogo": "https://flagcdn.com/w320/mx.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -1561,7 +1568,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2526105-brazil-basketball-vs-mexico-basketball"
                         },
                         {
                             "title": "Colombia vs Estados Unidos",
@@ -1927,7 +1935,7 @@
             "leagues": [
                 {
                     "name": "Liga Colombia",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/sdz1351580833297.png",
                     "flagCode": "",
                     "flagUrl": "",
                     "image": "",
