@@ -358,7 +358,7 @@
                             "flagUrl": "",
                             "homeCountryCode": "",
                             "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2625201-portmore-united-vs-mount-pleasant"
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2625203-mount-pleasant-vs-portmore-united"
                         }
                     ],
                     "flagCode": "",
@@ -2431,7 +2431,7 @@
                 },
                 {
                     "name": "Copa Centroamericana",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/qp8k4n1719350541.png",
                     "image": "",
                     "background": "",
                     "events": [
@@ -2468,7 +2468,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2625217-cartagin%c3%a9s-vs-alajuelense"
                         }
                     ],
                     "flagCode": "",
@@ -3012,13 +3013,13 @@
                             "time": "2026-12-02T19:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 52,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/ebruh81759234440.jpg",
                             "logo": "",
                             "homeTeam": "Boston Celtics",
                             "awayTeam": "Charlotte Hornets",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -3038,7 +3039,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2601978-boston-celtics-vs-charlotte-hornets"
                         },
                         {
                             "title": "Oklahoma City Thunder vs Brooklyn Nets",
@@ -3153,13 +3155,13 @@
                             "time": "2026-12-02T20:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 58,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/ydj3mc1759234756.jpg",
                             "logo": "",
                             "homeTeam": "Dallas Mavericks",
                             "awayTeam": "Orlando Magic",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -3179,7 +3181,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2601979-dallas-mavericks-vs-orlando-magic"
                         },
                         {
                             "title": "Milwaukee Bucks vs New York Knicks",
@@ -3416,13 +3419,13 @@
                             "time": "2026-12-02 21:30",
                             "timezone": "America/Lima",
                             "agendaOrder": 66,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/ejuumg1760901752.jpg",
                             "logo": "",
                             "homeTeam": "Utah Mammoth",
                             "awayTeam": "Winnipeg Jets",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 160,
                             "extraTime": 0,
                             "status": "",
@@ -3442,7 +3445,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2591931-utah-mammoth-vs-winnipeg-jets"
                         },
                         {
                             "title": "Montreal Canadiens vs Tampa Bay Lightning",
@@ -3521,13 +3525,13 @@
                             "time": "2026-12-02T20:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 61,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/47blx81760901755.jpg",
                             "logo": "",
                             "homeTeam": "St. Louis Blues",
                             "awayTeam": "Pittsburgh Penguins",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 160,
                             "extraTime": 0,
                             "status": "",
@@ -3547,7 +3551,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2591930-st.-louis-blues-vs-pittsburgh-penguins"
                         }
                     ],
                     "flagCode": "",
