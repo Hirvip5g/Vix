@@ -3049,7 +3049,7 @@
                             "time": "2026-12-02T20:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 55,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/by5tyt1759234585.jpg",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/zqm9fy1759234301.jpg",
                             "logo": "",
                             "homeTeam": "Oklahoma City Thunder",
                             "awayTeam": "Brooklyn Nets",
@@ -3076,7 +3076,7 @@
                             "flagUrl": "",
                             "homeCountryCode": "",
                             "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2601963-brooklyn-nets-vs-oklahoma-city-thunder"
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2601982-oklahoma-city-thunder-vs-brooklyn-nets"
                         },
                         {
                             "title": "New Orleans Pelicans vs Los Angeles Lakers",
@@ -3085,13 +3085,13 @@
                             "time": "2026-12-02T20:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 56,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/ta3yuw1759233814.jpg",
                             "logo": "",
                             "homeTeam": "New Orleans Pelicans",
                             "awayTeam": "Los Angeles Lakers",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -3111,7 +3111,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2601981-new-orleans-pelicans-vs-los-angeles-lakers"
                         },
                         {
                             "title": "San Antonio Spurs vs Toronto Raptors",
@@ -3120,13 +3121,13 @@
                             "time": "2026-12-02T20:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 57,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/ouc85y1759233054.jpg",
                             "logo": "",
                             "homeTeam": "San Antonio Spurs",
                             "awayTeam": "Toronto Raptors",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -3146,7 +3147,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2601988-san-antonio-spurs-vs-toronto-raptors"
                         },
                         {
                             "title": "Dallas Mavericks vs Orlando Magic",
@@ -3191,13 +3193,13 @@
                             "time": "2026-12-02T20:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 59,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/s4hw5a1759234385.jpg",
                             "logo": "",
                             "homeTeam": "Milwaukee Bucks",
                             "awayTeam": "New York Knicks",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -3217,7 +3219,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2601980-milwaukee-bucks-vs-new-york-knicks"
                         },
                         {
                             "title": "Atlanta Hawks vs Indiana Pacers",
@@ -3226,13 +3229,13 @@
                             "time": "2026-12-02T20:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 60,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/3m2uew1759234054.jpg",
                             "logo": "",
                             "homeTeam": "Atlanta Hawks",
                             "awayTeam": "Indiana Pacers",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -3252,7 +3255,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2601985-atlanta-hawks-vs-indiana-pacers"
                         },
                         {
                             "title": "Phoenix Suns vs Sacramento Kings",
@@ -3261,13 +3265,13 @@
                             "time": "2026-12-02T21:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 65,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/0oju5i1759233760.jpg",
                             "logo": "",
                             "homeTeam": "Phoenix Suns",
                             "awayTeam": "Sacramento Kings",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -3287,7 +3291,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2601983-phoenix-suns-vs-sacramento-kings"
                         },
                         {
                             "title": "Los Angeles Clippers vs Minnesota Timberwolves",
