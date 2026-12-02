@@ -263,9 +263,9 @@
         "url": "https://www.thesportsdb.com/league/4549-fiba-basketball-world-cup",
         "aliases": ["FIBA Basketball World Cup"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "Copa Centroamericana": {
+        "url": "https://www.thesportsdb.com/league/4739-concacaf-central-american-cup",
+        "aliases": ["CONCACAF Central American Cup"]
     },
     "demo": {
         "url": "demo",
