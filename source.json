@@ -152,7 +152,7 @@
         "aliases": ["UEFA Conference League"]
     },
     "Copa Chile": {
-        "url": "Copa Chile",
+        "url": "https://www.thesportsdb.com/league/5378-copa-chile",
         "aliases": ["Copa Chile"]
     },
     "Copa Ecuador": {
@@ -267,17 +267,17 @@
         "url": "https://www.thesportsdb.com/league/4739-concacaf-central-american-cup",
         "aliases": ["CONCACAF Central American Cup"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "Liga Arabia Saudita": {
+        "url": "https://www.thesportsdb.com/league/4668-saudi-arabian-pro-league",
+        "aliases": ["Saudi-Arabian Pro League"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "Copa de Países Bajos": {
+        "url": "https://www.thesportsdb.com/league/4902-dutch-knvb-cup",
+        "aliases": ["Dutch KNVB Cup"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "Liga Uruguay": {
+        "url": "https://www.thesportsdb.com/league/4432-uruguayan-primera-division",
+        "aliases": ["Uruguayan Primera Division"]
     },
     "demo": {
         "url": "demo",
