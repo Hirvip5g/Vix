@@ -2047,13 +2047,13 @@
                             "time": "2026-12-02T19:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 4,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/5xylqk1759234535.jpg",
+                            "image": "",
                             "logo": "",
                             "homeTeam": "Detroit Pistons",
                             "awayTeam": "Memphis Grizzlies",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
-                            "imageMode": "banner",
+                            "imageMode": "",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -2083,8 +2083,7 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2601976-detroit-pistons-vs-memphis-grizzlies"
+                            "awayCountryCode": ""
                         },
                         {
                             "title": "Philadelphia 76ers vs Denver Nuggets",
@@ -2417,7 +2416,7 @@
                             "time": "2026-12-02T22:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 32,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/6u15ct1759234518.jpg",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/lafjur1759234219.jpg",
                             "logo": "",
                             "homeTeam": "Los Angeles Clippers",
                             "awayTeam": "Minnesota Timberwolves",
@@ -2444,7 +2443,7 @@
                             "flagUrl": "",
                             "homeCountryCode": "",
                             "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2601984-los-angeles-clippers-vs-minnesota-timberwolves"
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2633722-minnesota-timberwolves-vs-los-angeles-clippers"
                         },
                         {
                             "title": "Miami Heat vs Washington Wizards",
