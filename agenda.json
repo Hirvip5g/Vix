@@ -1541,13 +1541,13 @@
                             "time": "2026-12-03 19:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 2,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/l539i11760901690.jpg",
+                            "image": "",
                             "logo": "",
                             "homeTeam": "Toronto Maple Leafs",
                             "awayTeam": "Florida Panthers",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png",
-                            "imageMode": "banner",
+                            "imageMode": "",
                             "duration": 160,
                             "extraTime": 0,
                             "status": "",
@@ -1567,8 +1567,7 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2591933-toronto-maple-leafs-vs-florida-panthers"
+                            "awayCountryCode": ""
                         },
                         {
                             "title": "Philadelphia Flyers vs New York Islanders",
