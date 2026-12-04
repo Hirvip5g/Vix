@@ -379,7 +379,7 @@
                 },
                 {
                     "name": "Superliga Turquía",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/dikktz1785779891.png",
                     "image": "",
                     "background": "",
                     "events": [
@@ -390,13 +390,13 @@
                             "time": "2026-12-04T12:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 21,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/4tbmf21786706452.jpg",
                             "logo": "",
                             "homeTeam": "Galatasaray",
                             "awayTeam": "Rizespor",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -416,7 +416,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2527844-galatasaray-vs-rizespor"
                         }
                     ],
                     "flagCode": "",
@@ -1030,7 +1031,7 @@
                 },
                 {
                     "name": "Liga Portugal",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
                     "image": "",
                     "background": "",
                     "events": [
