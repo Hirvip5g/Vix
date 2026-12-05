@@ -3997,13 +3997,13 @@
                             "time": "2026-12-05T13:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 59,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/48bbp81796463067.jpg",
                             "logo": "",
                             "homeTeam": "Adesanya",
                             "awayTeam": "Kopylov",
                             "homeLogo": "",
                             "awayLogo": "",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 240,
                             "extraTime": 0,
                             "status": "",
@@ -4043,7 +4043,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2633544-ufc-fight-night-295-adesanya-vs-kopylov"
                         }
                     ],
                     "flagCode": "",
