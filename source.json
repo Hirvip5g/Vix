@@ -1,7 +1,7 @@
 {
     "F1": {
         "url": "https://www.thesportsdb.com/league/4370-formula-1",
-        "aliases": ["f1", "formula 1", "formula one", "gp"]
+        "aliases": ["f1", "formula 1", "formula one", "gp", "GP de Abu Dhabi"]
     },
     "Premier League": {
         "url": "https://www.thesportsdb.com/league/4328-english-premier-league",
@@ -303,9 +303,9 @@
         "url": "https://www.thesportsdb.com/league/4899-chile-primera-b",
         "aliases": ["Chile Primera B"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "2. Bundesliga": {
+        "url": "https://www.thesportsdb.com/league/4399-german-2.-bundesliga",
+        "aliases": ["German 2. Bundesliga"]
     },
     "demo": {
         "url": "demo",
