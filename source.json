@@ -99,6 +99,10 @@
         "url": "https://www.thesportsdb.com/league/4725-copa-do-brasil",
         "aliases": ["Copa do Brasil"]
     },
+    "Copa Brasil": {
+        "url": "https://www.thesportsdb.com/league/4725-copa-do-brasil",
+        "aliases": ["Copa do Brasil"]
+    },
     "Liga BetPlay": {
         "url": "https://www.thesportsdb.com/league/4497-colombia-categoría-primera-a",
         "aliases": ["Colombian Liga DIMAYOR"]
@@ -168,7 +172,7 @@
         "aliases": ["Mexican Liga Femenil"]
     },
     "Eredivisie": {
-        "url": "Dutch Eredivisie",
+        "url": "https://www.thesportsdb.com/league/4337-dutch-eredivisie",
         "aliases": ["Dutch Eredivisie"]
     },
     "Liga de Naciones de la CONCACAF": {
@@ -287,17 +291,17 @@
         "url": "https://www.thesportsdb.com/league/4344-portuguese-primeira-liga",
         "aliases": ["Portuguese Primeira Liga"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "Copa Paraguay": {
+        "url": "https://www.thesportsdb.com/league/5499-copa-paraguay",
+        "aliases": ["Copa Paraguay"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "Liga Argentina": {
+        "url": "https://www.thesportsdb.com/league/4406-argentinian-primera-division",
+        "aliases": ["Argentinian Primera Division"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "Liga Ascenso Chile": {
+        "url": "https://www.thesportsdb.com/league/4899-chile-primera-b",
+        "aliases": ["Chile Primera B"]
     },
     "demo": {
         "url": "demo",
