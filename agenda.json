@@ -1041,7 +1041,7 @@
                 },
                 {
                     "name": "2. Bundesliga",
-                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/hl40981534764789.png",
                     "image": "",
                     "background": "",
                     "events": [
@@ -1052,13 +1052,13 @@
                             "time": "2026-12-06T07:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 13,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/fvfh9r1783076901.jpg",
                             "logo": "",
                             "homeTeam": "St. Pauli",
                             "awayTeam": "Heidenheim",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/270.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6418.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -1078,7 +1078,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2511858-st-pauli-vs-heidenheim"
                         },
                         {
                             "title": "Wolfsburg vs Magdeburg",
@@ -1087,13 +1088,13 @@
                             "time": "2026-12-06T07:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 14,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/pq65uw1783076898.jpg",
                             "logo": "",
                             "homeTeam": "Wolfsburg",
                             "awayTeam": "Magdeburg",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/138.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10382.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -1113,7 +1114,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2511854-wolfsburg-vs-magdeburg"
                         },
                         {
                             "title": "Darmstadt vs Eintracht Braunschweig",
@@ -1122,13 +1124,13 @@
                             "time": "2026-12-06T07:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 15,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/6rnflf1754042195.jpg",
                             "logo": "",
                             "homeTeam": "Darmstadt",
                             "awayTeam": "Eintracht Braunschweig",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3812.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3067.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -1148,7 +1150,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2511857-darmstadt-vs-eintracht-braunschweig"
                         }
                     ],
                     "flagCode": "",
