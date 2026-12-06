@@ -1987,7 +1987,7 @@
                 },
                 {
                     "name": "Eredivisie",
-                    "logo": "https://www.thesportsdb.com/images/ico/android-icon-192x192.png",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/5cdsu21725984946.png",
                     "image": "",
                     "background": "https://raw.githubusercontent.com/Hirvip5g/Vix/main/assets/ligas_fm/eredivisie.jpg",
                     "events": [
@@ -1998,13 +1998,13 @@
                             "time": "2026-12-06T08:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 22,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/9ucz7c1782210054.jpg",
                             "logo": "",
                             "homeTeam": "Ajax",
                             "awayTeam": "Utrecht",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -2068,7 +2068,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2489192-ajax-vs-utrecht"
                         },
                         {
                             "title": "Go Ahead Eagles vs Twente",
@@ -2077,13 +2078,13 @@
                             "time": "2026-12-06T08:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 23,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/1k9aal1782210059.jpg",
                             "logo": "",
                             "homeTeam": "Go Ahead Eagles",
                             "awayTeam": "Twente",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -2103,7 +2104,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2489198-go-ahead-eagles-vs-twente"
                         }
                     ],
                     "flagCode": "",
@@ -3086,7 +3088,7 @@
                 },
                 {
                     "name": "Copa Brasil",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/h38dax1582151151.png",
                     "image": "",
                     "background": "",
                     "events": [
@@ -3180,7 +3182,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2627946-gr%c3%aamio-vs-palmeiras"
                         }
                     ],
                     "flagCode": "",
@@ -3308,7 +3311,7 @@
                 },
                 {
                     "name": "Copa Paraguay",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/sk46bb1764024619.png",
                     "image": "",
                     "background": "https://raw.githubusercontent.com/Hirvip5g/Vix/main/assets/ligas_fm/copaparaguay.jpg",
                     "events": [
@@ -3401,7 +3404,7 @@
                 },
                 {
                     "name": "Liga Argentina",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/rk9xhx1768238251.png",
                     "image": "",
                     "background": "",
                     "events": [
@@ -3412,13 +3415,13 @@
                             "time": "2026-12-06T17:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 63,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/fscxpd1627854487.jpg",
                             "logo": "",
                             "homeTeam": "River Plate",
                             "awayTeam": "Independiente",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -3580,7 +3583,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2635157-river-plate-vs-independiente"
                         },
                         {
                             "title": "Rosario Central vs Boca Juniors",
@@ -3589,13 +3593,13 @@
                             "time": "2026-12-06T20:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 75,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/3cem4k1627854490.jpg",
                             "logo": "",
                             "homeTeam": "Rosario Central",
                             "awayTeam": "Boca Juniors",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -3767,7 +3771,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2635158-rosario-central-vs-boca-juniors"
                         }
                     ],
                     "flagCode": "",
@@ -3776,7 +3781,7 @@
                 },
                 {
                     "name": "Liga Ascenso Chile",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/t1vndf1738858796.png",
                     "image": "",
                     "background": "",
                     "events": [
@@ -3787,13 +3792,13 @@
                             "time": "2026-12-06T18:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 70,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/6cmh381778476267.jpg",
                             "logo": "",
                             "homeTeam": "San Luis",
                             "awayTeam": "Deportes Recoleta",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10143.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19197.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -3813,7 +3818,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2635787-san-luis-de-quillota-vs-deportes-recoleta"
                         },
                         {
                             "title": "Deportes Antofagasta vs San Marcos de Arica",
@@ -3822,13 +3828,13 @@
                             "time": "2026-12-06T18:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 71,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/lnnrye1758087999.jpg",
                             "logo": "",
                             "homeTeam": "Deportes Antofagasta",
                             "awayTeam": "San Marcos de Arica",
                             "homeLogo": "",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10138.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -3848,7 +3854,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2635788-deportes-antofagasta-vs-san-marcos-de-arica"
                         }
                     ],
                     "flagCode": "",
