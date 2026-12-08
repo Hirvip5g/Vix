@@ -17,7 +17,7 @@
                             "code": "CHA",
                             "time": "2026-12-08 12:45",
                             "timezone": "America/Lima",
-                            "agendaOrder": 22,
+                            "agendaOrder": 1,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/g1ry7i1787915658.jpg",
                             "logo": "",
                             "homeTeam": "Villarreal",
@@ -129,12 +129,74 @@
                             "sourceEventUrl": "https://www.thesportsdb.com/event/2594626-villarreal-vs-sabah-baku"
                         },
                         {
+                            "title": "Napoli vs Club Brujas",
+                            "league": "UEFA Champions League",
+                            "code": "CHA",
+                            "time": "2026-12-08 15:00",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 3,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "Napoli",
+                            "awayTeam": "Club Brujas",
+                            "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+                            "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/mz8y0q1771129880.png/medium",
+                            "imageMode": "",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Disney +",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream04.lat%2Flibre%2Flive1.php%3Fstream%3Ddisney7",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "ESPN 4",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream04.lat%2Flibre%2Flive1.php%3Fstream%3Despn4",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "ESPN 4 AR HD",
+                                    "url": "https://edge-live23-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2OTAzMjQxIiwic2lwIjoiODQuMjMzLjIzNC4xOTUiLCJwYXRoIjoiL2xpdmUvYzZlZHMvUXVpZXJvX0hEL1NBX0xpdmVfZGFzaF9lbmNfLyIsInNlc3Npb25fY2RuX2lkIjoiNzM5ZTBhMzBiZmMyMzViYyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNTMiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.nOSB1S3a5QQSaH19658-inrvh6DAS3c2TYKE-ybQ_hg98BkmWcU8X2eRB7Ji7P94dZV1kfjKBiflog2ULb6hKA==/live/c3eds/ESPNHD/SA_Live_dash_enc/ESPNHD.mpd",
+                                    "type": "clearkey",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": "https://foros.forounivers.com/uploads/monthly_2024_02/large.ESPN4.png.eb49e6eecab0c1a9e2c758279e2a6784.png",
+                                    "clearkey": {
+                                        "keyId": "d02981e6faeacef49c90fdb053ab641d",
+                                        "key": "645e13624e933841b1ea35cda1b55bd1"
+                                    },
+                                    "referer": "https://portal.app.flow.com.ar",
+                                    "origin": "https://portal.app.flow.com.ar",
+                                    "userAgent": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
                             "title": "Viking vs Feyenoord",
                             "league": "UEFA Champions League",
                             "code": "CHA",
                             "time": "2026-12-08T12:45:00-05:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 23,
+                            "agendaOrder": 2,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/ws8mnn1787915690.jpg",
                             "logo": "",
                             "homeTeam": "Viking",
@@ -255,7 +317,7 @@
                             "code": "CHA",
                             "time": "2026-12-08T15:00:00-05:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 24,
+                            "agendaOrder": 4,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/57fq8x1787915649.jpg",
                             "logo": "",
                             "homeTeam": "Barcelona",
@@ -403,7 +465,7 @@
                             "code": "CHA",
                             "time": "2026-12-08T15:00:00-05:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 25,
+                            "agendaOrder": 5,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/csqwum1787915570.jpg",
                             "logo": "",
                             "homeTeam": "Manchester United",
@@ -493,7 +555,7 @@
                             "code": "CHA",
                             "time": "2026-12-08T15:00:00-05:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 26,
+                            "agendaOrder": 6,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/00jji51787915608.jpg",
                             "logo": "",
                             "homeTeam": "Bayern Munich",
@@ -628,7 +690,7 @@
                             "code": "CHA",
                             "time": "2026-12-08T15:00:00-05:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 27,
+                            "agendaOrder": 7,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/y2jxhd1787915588.jpg",
                             "logo": "",
                             "homeTeam": "Aston Villa",
@@ -718,7 +780,7 @@
                             "code": "CHA",
                             "time": "2026-12-08T15:00:00-05:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 28,
+                            "agendaOrder": 8,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/vk2lfj1787915643.jpg",
                             "logo": "",
                             "homeTeam": "Roma",
@@ -798,7 +860,7 @@
                             "code": "CHA",
                             "time": "2026-12-08T15:00:00-05:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 29,
+                            "agendaOrder": 9,
                             "image": "",
                             "logo": "",
                             "homeTeam": "AEK Atenas",
@@ -871,7 +933,7 @@
                             "code": "ENG",
                             "time": "2026-12-08T15:00:00-05:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 30,
+                            "agendaOrder": 10,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/f58f4e1782468147.jpg",
                             "logo": "",
                             "homeTeam": "West Ham",
@@ -918,7 +980,7 @@
                             "code": "COL",
                             "time": "2026-12-08T17:45:00-05:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 31,
+                            "agendaOrder": 11,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/dvj0op1784787950.jpg",
                             "logo": "",
                             "homeTeam": "Real Cartagena",
@@ -989,7 +1051,7 @@
                             "code": "PE",
                             "time": "2026-12-08T18:00:00-05:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 32,
+                            "agendaOrder": 12,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/em05m11771925157.jpg",
                             "logo": "",
                             "homeTeam": "Universitario",
@@ -1050,7 +1112,7 @@
                             "code": "COL",
                             "time": "2026-12-08 20:15",
                             "timezone": "America/Lima",
-                            "agendaOrder": 34,
+                            "agendaOrder": 14,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/q9iv3j1754335331.jpg",
                             "logo": "",
                             "homeTeam": "Millonarios",
@@ -1112,7 +1174,7 @@
                             "code": "COL",
                             "time": "2026-12-08T20:15:00-05:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 35,
+                            "agendaOrder": 15,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/estrl61675412652.jpg",
                             "logo": "",
                             "homeTeam": "América de Cali",
@@ -1155,125 +1217,6 @@
             "icon": "🏀",
             "leagues": [
                 {
-                    "name": "NBA",
-                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/frdjqy1536585083.png",
-                    "image": "",
-                    "background": "https://raw.githubusercontent.com/Hirvip5g/Vix/main/assets/ligas_fm/nba.jpg",
-                    "events": [
-                        {
-                            "title": "Charlotte Hornets vs Toronto Raptors",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-07T19:30:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 17,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/0ng3gi1759233517.jpg",
-                            "logo": "",
-                            "homeTeam": "Charlotte Hornets",
-                            "awayTeam": "Toronto Raptors",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA League Pass 2",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Dnba2",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2633726-toronto-raptors-vs-charlotte-hornets"
-                        },
-                        {
-                            "title": "Brooklyn Nets vs Chicago Bulls",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-07T20:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 18,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/gxbixn1759233957.jpg",
-                            "logo": "",
-                            "homeTeam": "Brooklyn Nets",
-                            "awayTeam": "Chicago Bulls",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA League Pass 3",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Dnba3",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2633727-chicago-bulls-vs-brooklyn-nets"
-                        },
-                        {
-                            "title": "Golden State Warriors vs New Orleans Pelicans",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-07T20:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 19,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/fxe3wn1759234349.jpg",
-                            "logo": "",
-                            "homeTeam": "Golden State Warriors",
-                            "awayTeam": "New Orleans Pelicans",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA League Pass 4",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Dnba4",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2633728-new-orleans-pelicans-vs-golden-state-warriors"
-                        }
-                    ],
-                    "flagCode": "",
-                    "flagUrl": "",
-                    "leagueId": "nba"
-                },
-                {
                     "name": "NBA Cup",
                     "logo": "https://r2.thesportsdb.com/images/media/league/badge/frdjqy1536585083.png",
                     "image": "",
@@ -1285,7 +1228,7 @@
                             "code": "NBA",
                             "time": "2026-12-08 19:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 33,
+                            "agendaOrder": 13,
                             "image": "",
                             "logo": "",
                             "homeTeam": "Boston Celtics",
@@ -1330,7 +1273,7 @@
                             "code": "NBA",
                             "time": "2026-12-08T21:30:00-05:00",
                             "timezone": "America/Lima",
-                            "agendaOrder": 36,
+                            "agendaOrder": 16,
                             "image": "",
                             "logo": "",
                             "homeTeam": "San Antonio Spurs",
@@ -1375,163 +1318,7 @@
                     "leagueId": ""
                 }
             ]
-        },
-        {
-            "id": "nfl",
-            "name": "American Football",
-            "icon": "🏈",
-            "leagues": [
-                {
-                    "name": "NFL",
-                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/0z0j131793688031.png",
-                    "image": "",
-                    "background": "https://raw.githubusercontent.com/Hirvip5g/Vix/main/assets/ligas_fm/nfl.jpg",
-                    "events": [
-                        {
-                            "title": "Dallas Cowboys vs Seattle Seahawks",
-                            "league": "NFL",
-                            "code": "NFL",
-                            "time": "2026-12-07T20:15:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 20,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/jn9dtl1784759998.jpg",
-                            "logo": "",
-                            "homeTeam": "Dallas Cowboys",
-                            "awayTeam": "Seattle Seahawks",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "ESPN 2",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Despn2",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "ESPN 2 HD",
-                                    "url": "https://edge-live23-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2OTAzMjQxIiwic2lwIjoiODQuMjMzLjIzNC4xOTUiLCJwYXRoIjoiL2xpdmUvYzZlZHMvUXVpZXJvX0hEL1NBX0xpdmVfZGFzaF9lbmNfLyIsInNlc3Npb25fY2RuX2lkIjoiNzM5ZTBhMzBiZmMyMzViYyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNTMiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.nOSB1S3a5QQSaH19658-inrvh6DAS3c2TYKE-ybQ_hg98BkmWcU8X2eRB7Ji7P94dZV1kfjKBiflog2ULb6hKA==/live/c4eds/ESPN2_UY/SA_Live_dash_enc/ESPN2_UY.mpd",
-                                    "type": "clearkey",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://i.postimg.cc/D4yRcwg2/ESPN-2-Argentina.png",
-                                    "clearkey": {
-                                        "keyId": "3f2e12c72e1a011be0569fbd9ca486ab",
-                                        "key": "1273deabb3c043560fe264dd2b1690f1"
-                                    },
-                                    "referer": "https://portal.app.flow.com.ar",
-                                    "origin": "https://portal.app.flow.com.ar",
-                                    "userAgent": ""
-                                },
-                                {
-                                    "name": "ESPN 2 COL HD",
-                                    "url": "https://2500fff0c9974cafb2b31537448868b7.mediatailor.us-east-1.amazonaws.com/v1/dash/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/live_1098/1098_ESPN_2_COLOMBIA_DASH/manifest.mpd",
-                                    "type": "clearkey",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://i.postimg.cc/D4yRcwg2/ESPN-2-Argentina.png",
-                                    "clearkey": {
-                                        "keyId": "5fafd88bd40f3219bb129800eb108443",
-                                        "key": "e4b84a2a85d31f0cfb09a0706045f44d"
-                                    },
-                                    "referer": "https://portal.app.flow.com.ar",
-                                    "origin": "https://portal.app.flow.com.ar",
-                                    "userAgent": ""
-                                },
-                                {
-                                    "name": "ESPN 2 CO HD",
-                                    "url": "http://190.60.48.151:8010/play/a09l/index.m3u8",
-                                    "type": "m3u8",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://r2.thesportsdb.com/images/media/channel/logo/pvvydr1660761581.png",
-                                    "clearkey": null,
-                                    "referer": "",
-                                    "origin": "",
-                                    "userAgent": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2475566-seattle-seahawks-vs-dallas-cowboys"
-                        }
-                    ],
-                    "flagCode": "",
-                    "flagUrl": "",
-                    "leagueId": "nfl"
-                }
-            ]
-        },
-        {
-            "id": "hockey",
-            "name": "Hockey",
-            "icon": "🏒",
-            "leagues": [
-                {
-                    "name": "NHL",
-                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/4cem2k1619616539.png",
-                    "image": "",
-                    "background": "https://raw.githubusercontent.com/Hirvip5g/Vix/main/assets/ligas_fm/nhl.jpg",
-                    "events": [
-                        {
-                            "title": "Washington Capitals vs Vancouver Canucks",
-                            "league": "NHL",
-                            "code": "NHL",
-                            "time": "2026-12-07 21:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 21,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/k4l4xj1760900607.jpg",
-                            "logo": "",
-                            "homeTeam": "Washington Capitals",
-                            "awayTeam": "Vancouver Canucks",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
-                            "imageMode": "banner",
-                            "duration": 160,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "Disney +",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Ddisney7",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2591969-vancouver-canucks-vs-washington-capitals"
-                        }
-                    ],
-                    "flagCode": "",
-                    "flagUrl": "",
-                    "leagueId": "nhl"
-                }
-            ]
         }
     ],
-    "updated": "2026-12-07 22:15:41"
+    "updated": "2026-12-08 14:45:46"
 }
