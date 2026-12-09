@@ -381,7 +381,7 @@
                 },
                 {
                     "name": "Copa Intercontinental",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/p35wxr1765813800.png",
                     "image": "",
                     "background": "",
                     "events": [
@@ -445,7 +445,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2634872-palmeiras-vs-toluca"
                         }
                     ],
                     "flagCode": "",
@@ -454,7 +455,7 @@
                 },
                 {
                     "name": "Champions League",
-                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/gsbq4k1719686780.png",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/facv1u1742998896.png",
                     "image": "",
                     "background": "",
                     "events": [
@@ -465,13 +466,13 @@
                             "time": "2026-12-09T12:45:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 20,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/d1w5oz1787915665.jpg",
                             "logo": "",
                             "homeTeam": "Real Betis",
                             "awayTeam": "Como",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -603,7 +604,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2594634-real-betis-vs-como"
                         },
                         {
                             "title": "Slovan Bratislava vs Shakhtar Donetsk",
@@ -612,13 +614,13 @@
                             "time": "2026-12-09T12:45:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 21,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/i71zam1787915688.jpg",
                             "logo": "",
                             "homeTeam": "Slovan Bratislava",
                             "awayTeam": "Shakhtar Donetsk",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -723,7 +725,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2594662-slovan-bratislava-vs-shakhtar-donetsk"
                         },
                         {
                             "title": "Arsenal vs Real Madrid",
@@ -732,13 +735,13 @@
                             "time": "2026-12-09T15:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 24,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/wye0211787915578.jpg",
                             "logo": "",
                             "homeTeam": "Arsenal",
                             "awayTeam": "Real Madrid",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -829,7 +832,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2594545-arsenal-vs-real-madrid"
                         },
                         {
                             "title": "Borussia Dortmund vs Inter de Milán",
@@ -838,13 +842,13 @@
                             "time": "2026-12-09T15:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 25,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/tk8qiv1787915609.jpg",
                             "logo": "",
                             "homeTeam": "Borussia Dortmund",
                             "awayTeam": "Inter de Milán",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -935,7 +939,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2594571-borussia-dortmund-vs-inter-milan"
                         },
                         {
                             "title": "Liverpool vs Porto",
@@ -944,13 +949,13 @@
                             "time": "2026-12-09T15:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 26,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/xjgtj11787915574.jpg",
                             "logo": "",
                             "homeTeam": "Liverpool",
                             "awayTeam": "Porto",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -1079,7 +1084,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2594540-liverpool-vs-porto"
                         },
                         {
                             "title": "PSV Eindhoven vs Atlético Madrid",
@@ -1088,13 +1094,13 @@
                             "time": "2026-12-09T15:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 27,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/3uxp631787915620.jpg",
                             "logo": "",
                             "homeTeam": "PSV Eindhoven",
                             "awayTeam": "Atlético Madrid",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -1199,7 +1205,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2594584-psv-eindhoven-vs-atl%c3%a9tico-madrid"
                         },
                         {
                             "title": "LASK vs Fenerbahçe",
@@ -1208,13 +1215,13 @@
                             "time": "2026-12-09T15:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 28,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/x45q7m1787915697.jpg",
                             "logo": "",
                             "homeTeam": "LASK",
                             "awayTeam": "Fenerbahçe",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -1261,7 +1268,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2594673-lask-vs-fenerbah%c3%a7e"
                         },
                         {
                             "title": "Stuttgart vs Lille",
@@ -1270,13 +1278,13 @@
                             "time": "2026-12-09T15:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 29,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/rqm43g1787915612.jpg",
                             "logo": "",
                             "homeTeam": "Stuttgart",
                             "awayTeam": "Lille",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -1323,7 +1331,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2594575-stuttgart-vs-lille"
                         },
                         {
                             "title": "Lens vs Bodø/Glimt",
@@ -1332,13 +1341,13 @@
                             "time": "2026-12-09T15:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 30,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/3z3ajn1787915602.jpg",
                             "logo": "",
                             "homeTeam": "Lens",
                             "awayTeam": "Bodø/Glimt",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -1385,7 +1394,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2594565-lens-vs-bod%c3%b8glimt"
                         }
                     ],
                     "flagCode": "",
@@ -1465,7 +1475,7 @@
                 },
                 {
                     "name": "LaLiga Hypermotion",
-                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/r7u6821688425700.png",
                     "image": "",
                     "background": "",
                     "events": [
@@ -1502,7 +1512,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2505847-fc-andorra-vs-mallorca"
                         },
                         {
                             "title": "Castellón vs Eibar",
@@ -1511,13 +1522,13 @@
                             "time": "2026-12-09T15:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 32,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/33pvk31755421534.jpg",
                             "logo": "",
                             "homeTeam": "Castellón",
                             "awayTeam": "Eibar",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4438.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3752.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -1537,7 +1548,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2505846-castell%c3%b3n-vs-eibar"
                         },
                         {
                             "title": "Granada vs Tenerife",
@@ -1572,7 +1584,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2505843-granada-vs-tenerife"
                         }
                     ],
                     "flagCode": "",
@@ -1719,7 +1732,7 @@
             "leagues": [
                 {
                     "name": "NBA Cup",
-                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/frdjqy1536585083.png",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/iv3t3o1730139992.png",
                     "image": "",
                     "background": "",
                     "events": [
@@ -1766,7 +1779,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2646438-atlanta-hawks-vs-boston-celtics"
                         },
                         {
                             "title": "San Antonio Spurs vs Memphis Grizzlies",
@@ -1811,7 +1825,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2646439-memphis-grizzlies-vs-san-antonio-spurs"
                         }
                     ],
                     "flagCode": "",
