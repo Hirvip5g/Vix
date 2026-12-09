@@ -127,6 +127,10 @@
         "url": "https://www.thesportsdb.com/league/4480-uefa-champions-league",
         "aliases": ["UEFA Champions League"]
     },
+    "Champions League": {
+        "url": "https://www.thesportsdb.com/league/4480-uefa-champions-league",
+        "aliases": ["UEFA Champions League"]
+    },
     "Brasileirão": {
         "url": "https://www.thesportsdb.com/league/4351-brazilian-serie-a",
         "aliases": ["Brazilian Serie A"]
@@ -307,17 +311,17 @@
         "url": "https://www.thesportsdb.com/league/4399-german-2.-bundesliga",
         "aliases": ["German 2. Bundesliga"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "NBA Cup": {
+        "url": "https://www.thesportsdb.com/league/5506-nba-cup",
+        "aliases": ["NBA Cup"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "Copa Intercontinental": {
+        "url": "https://www.thesportsdb.com/league/5696-fifa-intercontinental-cup",
+        "aliases": ["FIFA Intercontinental Cup"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "LaLiga Hypermotion": {
+        "url": "https://www.thesportsdb.com/league/4400-spanish-la-liga-2",
+        "aliases": ["Spanish La Liga 2"]
     },
     "demo": {
         "url": "demo",
