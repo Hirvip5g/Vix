@@ -8,7 +8,7 @@
         "aliases": ["slavia praha", "slavia prague", "slavia praga"]
     },
     "Sporting CP": {
-        "search_name": "Sporting Lisbon",
+        "search_name": "Sporting CP",
         "aliases": ["sporting cp", "sporting lisbon", "sporting de lisboa"]
     },
     "Inter": {
@@ -40,6 +40,10 @@
         "aliases": ["Bayer Leverkusen"]
     },
     "Olympique Marseille": {
+        "search_name": "Marseille",
+        "aliases": ["Marseille"]
+    },
+    "Olympique Marsella": {
         "search_name": "Marseille",
         "aliases": ["Marseille"]
     },
@@ -149,7 +153,7 @@
     },
     "PSG": {
         "search_name": "Paris Saint-Germain",
-        "aliases": ["Paris Saint-Germain"]
+        "aliases": ["Paris Saint-Germain", "Paris Saint-Germain Women"]
     },
     "Estudiantes Río Cuarto": {
         "search_name": "Estudiantes de Río Cuarto",
@@ -162,54 +166,6 @@
     "Central Córdoba SdE": {
         "search_name": "Central Córdoba de Santiago del Estero",
         "aliases": ["Central Córdoba de Santiago del Estero"]
-    },
-    "Real Soacha Cundinamarca": {
-        "search_name": "Real Cundinamarca",
-        "aliases": ["Real Cundinamarca"]
-    },
-    "Chipre": {
-        "search_name": "Cyprus",
-        "aliases": ["DEMO2"]
-    },
-    "Turquía": {
-        "search_name": "Turkey",
-        "aliases": ["DEMO2"]
-    },
-    "Belgium": {
-        "search_name": "Bélgica",
-        "aliases": ["DEMO2"]
-    },
-    "Bielorrusia": {
-        "search_name": "Belarus",
-        "aliases": ["DEMO2"]
-    },
-    "Letonia": {
-        "search_name": "Latvia",
-        "aliases": ["DEMO2"]
-    },
-    "Finlandia": {
-        "search_name": "Finland",
-        "aliases": ["DEMO2"]
-    },
-    "Francia": {
-        "search_name": "France",
-        "aliases": ["DEMO2"]
-    },
-    "Italia": {
-        "search_name": "Italy",
-        "aliases": ["DEMO2"]
-    },
-    "Inglaterra": {
-        "search_name": "England",
-        "aliases": ["DEMO2"]
-    },
-    "Croacia": {
-        "search_name": "Croatia",
-        "aliases": ["DEMO2"]
-    },
-    "República Checa": {
-        "search_name": "Czech Republic",
-        "aliases": ["DEMO2"]
     },
     "Curazao": {
         "search_name": "Curaçao",
@@ -323,6 +279,14 @@
         "search_name": "Moldova",
         "aliases": ["DEMO2"]
     },
+    "Inter Bogotá": {
+        "search_name": "Internacional de Bogotá",
+        "aliases": ["DEMO2"]
+    },
+    "Santa Fe": {
+        "search_name": "Independiente Santa Fe",
+        "aliases": ["DEMO2"]
+    },
     "Hungría": {
         "search_name": "Hungary",
         "aliases": ["DEMO2"]
@@ -371,108 +335,176 @@
         "search_name": "Brazil",
         "aliases": ["DEMO2"]
     },
-    "Dynamo Dresden": {
-        "search_name": "Dynamo Dresden",
+    "Real Sociedad II": {
+        "search_name": "Real Sociedad B",
         "aliases": ["DEMO2"]
     },
-    "Arminia Bielefeld": {
-        "search_name": "Arminia Bielefeld",
+    "Sporting Gijón": {
+        "search_name": "Sporting de Gijón",
         "aliases": ["DEMO2"]
     },
-    "Energie Cottbus": {
-        "search_name": "Energie Cottbus",
+    "Sporting Gijón": {
+        "search_name": "Sporting de Gijón",
         "aliases": ["DEMO2"]
     },
-    "Osnabrück": {
-        "search_name": "Osnabrück",
+    "Fortaleza CEIF": {
+        "search_name": "Fortaleza FC",
         "aliases": ["DEMO2"]
     },
-    "Sporting Lisboa": {
-        "search_name": "Sporting CP",
+    "San Vicente / Granadinas": {
+        "search_name": "St Vincent and the Grenadines",
         "aliases": ["DEMO2"]
     },
-    "Marítimo": {
-        "search_name": "Marítimo",
+    "Belice": {
+        "search_name": "Belize",
         "aliases": ["DEMO2"]
     },
-    "DEMO": {
+    "Kazajstán": {
+        "search_name": "Kazakhstan",
+        "aliases": ["DEMO2"]
+    },
+    "Eslovaquia": {
+        "search_name": "Slovakia",
+        "aliases": ["DEMO2"]
+    },
+    "Lituania": {
+        "search_name": "Lithuania",
+        "aliases": ["DEMO2"]
+    },
+    "Liechtenstein": {
+        "search_name": "Liechtenstein",
+        "aliases": ["DEMO2"]
+    },
+    "UTC Cajamarca": {
+        "search_name": "Universidad Técnica de Cajamarca",
+        "aliases": ["DEMO2"]
+    },
+    "Celta de Vigo II": {
+        "search_name": "Celta Fortuna",
+        "aliases": ["DEMO2"]
+    },
+    "Rusia": {
+        "search_name": "Russia",
+        "aliases": ["DEMO2"]
+    },
+    "Chile": {
+        "search_name": "Chile",
+        "aliases": ["DEMO2"]
+    },
+    "Colombia": {
+        "search_name": "Colombia",
+        "aliases": ["DEMO2"]
+    },
+    "Guayana Francesa": {
+        "search_name": "French Guiana",
+        "aliases": ["DEMO2"]
+    },
+    "San Vicente / Granadinas": {
+        "search_name": "St Vincent and the Grenadines",
+        "aliases": ["DEMO2"]
+    },
+    "EE. UU.": {
+        "search_name": "USA",
+        "aliases": ["DEMO2"]
+    },
+    "Inter Bogotá": {
+        "search_name": "Internacional de Bogotá",
+        "aliases": ["DEMO2"]
+    },
+    "América de Cali": {
+        "search_name": "América de Cali",
+        "aliases": ["DEMO2"]
+    },
+    "Chelsea": {
         "search_name": "DEMO",
         "aliases": ["DEMO2"]
     },
-    "DEMO": {
-        "search_name": "DEMO",
+    "Chelsea": {
+        "search_name": "Chelsea",
+        "aliases": ["Chelsea Women"]
+    },
+    "Chelsea FC": {
+        "search_name": "Chelsea Women",
         "aliases": ["DEMO2"]
     },
-    "DEMO": {
-        "search_name": "DEMO",
+    "Orlando City SC": {
+        "search_name": "Orlando City",
         "aliases": ["DEMO2"]
     },
-    "DEMO": {
-        "search_name": "DEMO",
+    "Cincinnati": {
+        "search_name": "FC Cincinnati",
         "aliases": ["DEMO2"]
     },
-    "DEMO": {
-        "search_name": "DEMO",
+    "Seattle Sounders FC": {
+        "search_name": "Seattle Sounders",
         "aliases": ["DEMO2"]
     },
-    "DEMO": {
-        "search_name": "DEMO",
+    "Suns": {
+        "search_name": "Phoenix Suns",
         "aliases": ["DEMO2"]
     },
-    "DEMO": {
-        "search_name": "DEMO",
+    "Clippers": {
+        "search_name": "Los Angeles Clippers",
         "aliases": ["DEMO2"]
     },
-    "DEMO": {
-        "search_name": "DEMO",
+    "Bélgica Sub-17": {
+        "search_name": "Belgium U17",
         "aliases": ["DEMO2"]
     },
-    "DEMO": {
-        "search_name": "DEMO",
+    "Vietnam Sub-17": {
+        "search_name": "Vietnam U17",
         "aliases": ["DEMO2"]
     },
-    "DEMO": {
-        "search_name": "DEMO",
+    "España Sub-17": {
+        "search_name": "Spain U17",
         "aliases": ["DEMO2"]
     },
-    "DEMO": {
-        "search_name": "DEMO",
+    "China PR Sub-17": {
+        "search_name": "China U17",
         "aliases": ["DEMO2"]
     },
-    "DEMO": {
-        "search_name": "DEMO",
+    "Italia Sub-17": {
+        "search_name": "Italy U17",
         "aliases": ["DEMO2"]
     },
-    "DEMO": {
-        "search_name": "DEMO",
+    "Jamaica Sub-17": {
+        "search_name": "Jamaica U17",
         "aliases": ["DEMO2"]
     },
-    "DEMO": {
-        "search_name": "DEMO",
+    "Senegal Sub-17": {
+        "search_name": "Senegal U17",
         "aliases": ["DEMO2"]
     },
-    "DEMO": {
-        "search_name": "DEMO",
+    "Croacia Sub-17": {
+        "search_name": "Croatia U17",
         "aliases": ["DEMO2"]
     },
-    "DEMO": {
-        "search_name": "DEMO",
+    "Al Nassr": {
+        "search_name": "Al-Nassr",
         "aliases": ["DEMO2"]
     },
-    "DEMO": {
-        "search_name": "DEMO",
+    "UD da Serra": {
+        "search_name": "União da Serra",
         "aliases": ["DEMO2"]
     },
-    "DEMO": {
-        "search_name": "DEMO",
+    "PSV": {
+        "search_name": "PSV Eindhoven",
         "aliases": ["DEMO2"]
     },
-    "DEMO": {
-        "search_name": "DEMO",
+    "NEC": {
+        "search_name": "NEC Nijmegen",
         "aliases": ["DEMO2"]
     },
-    "DEMO": {
-        "search_name": "DEMO",
+    "Sporting Braga": {
+        "search_name": "Braga",
+        "aliases": ["DEMO2"]
+    },
+    "Atlético de Madrid": {
+        "search_name": "Atlético Madrid",
+        "aliases": ["DEMO2"]
+    },
+    "Wolfsburgo": {
+        "search_name": "Wolfsburg",
         "aliases": ["DEMO2"]
     },
     "DEMO": {
