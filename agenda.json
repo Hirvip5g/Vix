@@ -1163,8 +1163,7 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2648826-senegal-u17-vs-france-u17"
+                            "awayCountryCode": ""
                         },
                         {
                             "title": "España vs Italia",
@@ -1226,8 +1225,7 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2648827-spain-u17-vs-italy-u17"
+                            "awayCountryCode": ""
                         }
                     ],
                     "flagCode": "",
@@ -1247,13 +1245,13 @@
                             "time": "2026-12-13T07:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 22,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/7xqqs11783076903.jpg",
                             "logo": "",
                             "homeTeam": "Greuther Fürth",
                             "awayTeam": "Wolfsburgo",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3070.png",
                             "awayLogo": "https://upload.wikimedia.org/wikipedia/commons/c/c5/VfL_Wolfsburg_logo_2026.svg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=original",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -1290,7 +1288,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2511865-greuther-f%c3%bcrth-vs-wolfsburg"
                         }
                     ],
                     "flagCode": "",
@@ -1310,13 +1309,13 @@
                             "time": "2026-12-13T08:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 23,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/lmdwno1784904623.jpg",
                             "logo": "",
                             "homeTeam": "Atlético de Madrid",
                             "awayTeam": "Valencia",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -1397,7 +1396,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2506319-atl%c3%a9tico-madrid-vs-valencia"
                         },
                         {
                             "title": "Deportivo La Coruña vs Athletic Bilbao",
@@ -1688,13 +1688,13 @@
                             "time": "2026-12-13T08:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 24,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/0e1uyk1755421239.jpg",
                             "logo": "",
                             "homeTeam": "Eibar",
                             "awayTeam": "Sporting Gijón",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3752.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -1714,7 +1714,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2505896-eibar-vs-sporting-de-gij%c3%b3n"
                         },
                         {
                             "title": "Granada vs Girona",
