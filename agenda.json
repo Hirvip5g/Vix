@@ -3126,7 +3126,7 @@
                             "time": "2026-12-12T19:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 9,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/sx2x4x1759233403.jpg",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/k629bw1759233845.jpg",
                             "logo": "",
                             "homeTeam": "Orlando Magic",
                             "awayTeam": "Philadelphia 76ers",
@@ -3153,7 +3153,7 @@
                             "flagUrl": "",
                             "homeCountryCode": "",
                             "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2601992-philadelphia-76ers-vs-orlando-magic"
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602004-orlando-magic-vs-philadelphia-76ers"
                         },
                         {
                             "title": "Golden State Warriors vs Cleveland Cavaliers",
@@ -3580,13 +3580,13 @@
                             "time": "2026-12-13T21:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 72,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/vm8jrb1759234758.jpg",
                             "logo": "",
                             "homeTeam": "New Orleans Pelicans",
                             "awayTeam": "Sacramento Kings",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -3606,7 +3606,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602003-sacramento-kings-vs-new-orleans-pelicans"
                         }
                     ],
                     "flagCode": "",
