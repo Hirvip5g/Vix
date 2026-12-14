@@ -786,7 +786,7 @@
                 },
                 {
                     "name": "Liga MX Femenil",
-                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/dwcolc1796012494.png",
+                    "logo": "",
                     "image": "",
                     "background": "https://raw.githubusercontent.com/Hirvip5g/Vix/main/assets/ligas_fm/ligamx.jpg",
                     "events": [
@@ -840,8 +840,7 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2630203-am%c3%a9rica-femenil-vs-pumas-unam-femenil"
+                            "awayCountryCode": ""
                         }
                     ],
                     "flagCode": "",
