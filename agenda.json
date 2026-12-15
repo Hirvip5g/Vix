@@ -6,160 +6,6 @@
             "icon": "⚽",
             "leagues": [
                 {
-                    "name": "NCAA Fútbol",
-                    "logo": "",
-                    "image": "",
-                    "background": "",
-                    "events": [
-                        {
-                            "title": "Marshall vs Oregon State",
-                            "league": "NCAA Fútbol",
-                            "code": "USA",
-                            "time": "2026-12-14 19:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 8,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Marshall",
-                            "awayTeam": "Oregon State",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "Disney +",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Ddisney5",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "ESPN 3",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Despn3",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "ESPN 3 FHD",
-                                    "url": "https://f648185a3ca04006a528cda76d1e64e8.mediatailor.us-east-1.amazonaws.com/v1/dash/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/live_1102/1102_ESPN_3_ANDINA_DASH/manifest.mpd",
-                                    "type": "clearkey",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://i.postimg.cc/0MCLmw7Z/ESPN-3-Argentina.png",
-                                    "clearkey": {
-                                        "keyId": "6c415e76814b3428aa873ddc2114b2ca",
-                                        "key": "3ff370cd3b42847081456488d902b160"
-                                    },
-                                    "referer": "https://portal.app.flow.com.ar",
-                                    "origin": "https://portal.app.flow.com.ar",
-                                    "userAgent": ""
-                                },
-                                {
-                                    "name": "ESPN 3 AR HD",
-                                    "url": "https://a1e60c26d2ae49198ea177161fdedf3f.mediatailor.us-east-1.amazonaws.com/v1/dash/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/live_1103/1103_ESPN_3_SUR_DASH/manifest.mpd",
-                                    "type": "clearkey",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://i.postimg.cc/0MCLmw7Z/ESPN-3-Argentina.png",
-                                    "clearkey": {
-                                        "keyId": "06715229b8493b7398e84e2fdba1d880",
-                                        "key": "d7ea84a53061f1523c60cb6c4bf78e79"
-                                    },
-                                    "referer": "https://portal.app.flow.com.ar",
-                                    "origin": "https://portal.app.flow.com.ar",
-                                    "userAgent": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        }
-                    ],
-                    "flagCode": "",
-                    "flagUrl": "",
-                    "leagueId": ""
-                },
-                {
-                    "name": "Liga MX Femenil",
-                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/dwcolc1796012494.png",
-                    "image": "",
-                    "background": "https://raw.githubusercontent.com/Hirvip5g/Vix/main/assets/ligas_fm/ligamx.jpg",
-                    "events": [
-                        {
-                            "title": "América vs Pumas UNAM",
-                            "league": "Liga MX Femenil",
-                            "code": "LIGAMX",
-                            "time": "2026-12-14T20:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 13,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "América",
-                            "awayTeam": "Pumas UNAM",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/227.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/233.png",
-                            "imageMode": "",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "TUDN MX",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Dtudnmx",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "TUDN MX FHD",
-                                    "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/26hxutyti4/out/v1/c7064d5b251a4564b53e0854426b9c8f/cenc.mpd",
-                                    "type": "clearkey",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/TUDN_Logo.svg/1280px-TUDN_Logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-                                    "clearkey": {
-                                        "keyId": "763ce1ebcaf23502c8cf357c6ef423e1",
-                                        "key": "0c5e6c0820a1ea28753721db00272411"
-                                    },
-                                    "referer": "https://www.primevideo.com/",
-                                    "origin": "",
-                                    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0"
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2630203-am%c3%a9rica-femenil-vs-pumas-unam-femenil"
-                        }
-                    ],
-                    "flagCode": "",
-                    "flagUrl": "",
-                    "leagueId": "ligamx"
-                },
-                {
                     "name": "Liga Arabia Saudita",
                     "logo": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
                     "image": "",
@@ -750,150 +596,6 @@
                     "background": "https://raw.githubusercontent.com/Hirvip5g/Vix/main/assets/ligas_fm/nba.jpg",
                     "events": [
                         {
-                            "title": "Toronto Raptors vs Charlotte Hornets",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-14T19:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 9,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/dhpgse1759233817.jpg",
-                            "logo": "",
-                            "homeTeam": "Toronto Raptors",
-                            "awayTeam": "Charlotte Hornets",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA League Pass 1",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Dnba1",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602006-charlotte-hornets-vs-toronto-raptors"
-                        },
-                        {
-                            "title": "Brooklyn Nets vs Detroit Pistons",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-14T19:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 10,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/1hgkba1759234470.jpg",
-                            "logo": "",
-                            "homeTeam": "Brooklyn Nets",
-                            "awayTeam": "Detroit Pistons",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA League Pass 2",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Dnba2",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602005-detroit-pistons-vs-brooklyn-nets"
-                        },
-                        {
-                            "title": "Philadelphia 76ers vs Orlando Magic",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-14T19:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 11,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/k629bw1759233845.jpg",
-                            "logo": "",
-                            "homeTeam": "Philadelphia 76ers",
-                            "awayTeam": "Orlando Magic",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA League Pass 3",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Dnba3",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602004-orlando-magic-vs-philadelphia-76ers"
-                        },
-                        {
-                            "title": "Washington Wizards vs Boston Celtics",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-14T19:30:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 12,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/72ygqj1759234546.jpg",
-                            "logo": "",
-                            "homeTeam": "Washington Wizards",
-                            "awayTeam": "Boston Celtics",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA League Pass 4",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Dnba4",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602007-boston-celtics-vs-washington-wizards"
-                        },
-                        {
                             "title": "Miami Heat vs Chicago Bulls",
                             "league": "NBA",
                             "code": "NBA",
@@ -1116,13 +818,13 @@
                             "time": "2026-12-14T22:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 21,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/yurqv01759234436.jpg",
                             "logo": "",
                             "homeTeam": "New Orleans Pelicans",
                             "awayTeam": "Los Angeles Lakers",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -1142,7 +844,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602014-los-angeles-lakers-vs-new-orleans-pelicans"
                         },
                         {
                             "title": "San Antonio Spurs vs Cleveland Cavaliers",
@@ -1151,13 +854,13 @@
                             "time": "2026-12-15T20:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 35,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/s0qd4d1759233522.jpg",
                             "logo": "",
                             "homeTeam": "San Antonio Spurs",
                             "awayTeam": "Cleveland Cavaliers",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -1187,7 +890,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602015-cleveland-cavaliers-vs-san-antonio-spurs"
                         },
                         {
                             "title": "Denver Nuggets vs Portland Trail Blazers",
@@ -1196,13 +900,13 @@
                             "time": "2026-12-15T23:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 36,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/rwlwgf1759234304.jpg",
                             "logo": "",
                             "homeTeam": "Denver Nuggets",
                             "awayTeam": "Portland Trail Blazers",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -1232,7 +936,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602016-portland-trail-blazers-vs-denver-nuggets"
                         }
                     ],
                     "flagCode": "",
@@ -1458,5 +1163,5 @@
             ]
         }
     ],
-    "updated": "2026-12-14 18:15:14"
+    "updated": "2026-12-14 22:41:48"
 }
