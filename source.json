@@ -191,6 +191,10 @@
         "url": "https://www.thesportsdb.com/league/4889-uefa-womens-champions-league",
         "aliases": ["UEFA Womens Champions League"]
     },
+    "UEFA Champions League Femenina": {
+        "url": "https://www.thesportsdb.com/league/4889-uefa-womens-champions-league",
+        "aliases": ["UEFA Womens Champions League"]
+    },
     "Liga de Naciones": {
         "url": "https://www.thesportsdb.com/league/4490-uefa-nations-league",
         "aliases": ["UEFA Nations League"]
