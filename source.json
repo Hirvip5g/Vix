@@ -323,13 +323,13 @@
         "url": "https://www.thesportsdb.com/league/4400-spanish-la-liga-2",
         "aliases": ["Spanish La Liga 2"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "Carabao Cup": {
+        "url": "https://www.thesportsdb.com/league/4570-efl-cup",
+        "aliases": ["EFL Cup"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "Copa Holanda": {
+        "url": "https://www.thesportsdb.com/league/4902-dutch-knvb-cup",
+        "aliases": ["Dutch KNVB Cup"]
     },
     "demo": {
         "url": "demo",
