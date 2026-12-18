@@ -1136,13 +1136,13 @@
                             "time": "2026-12-18T20:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 75,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/j8om0b1759234504.jpg",
                             "logo": "",
                             "homeTeam": "Phoenix Suns",
                             "awayTeam": "Milwaukee Bucks",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -1162,7 +1162,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602041-milwaukee-bucks-vs-phoenix-suns"
                         },
                         {
                             "title": "Houston Rockets vs Memphis Grizzlies",
@@ -1171,13 +1172,13 @@
                             "time": "2026-12-18T20:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 77,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/b2o8qa1759234677.jpg",
                             "logo": "",
                             "homeTeam": "Houston Rockets",
                             "awayTeam": "Memphis Grizzlies",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -1197,7 +1198,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602040-memphis-grizzlies-vs-houston-rockets"
                         },
                         {
                             "title": "Los Angeles Lakers vs Minnesota Timberwolves",
