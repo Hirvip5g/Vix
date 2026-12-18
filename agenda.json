@@ -6,52 +6,6 @@
             "icon": "⚽",
             "leagues": [
                 {
-                    "name": "Copa Portugal",
-                    "logo": "",
-                    "image": "",
-                    "background": "",
-                    "events": [
-                        {
-                            "title": "Benfica vs Tondela",
-                            "league": "Copa Portugal",
-                            "code": "POR",
-                            "time": "2026-12-17 15:45",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 58,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Benfica",
-                            "awayTeam": "Tondela",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/12706.png",
-                            "imageMode": "",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "Evento 1",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Devento1",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        }
-                    ],
-                    "flagCode": "",
-                    "flagUrl": "",
-                    "leagueId": ""
-                },
-                {
                     "name": "Superliga Turquía",
                     "logo": "https://r2.thesportsdb.com/images/media/league/badge/dikktz1785779891.png",
                     "image": "",
@@ -61,7 +15,7 @@
                             "title": "Kasımpaşa vs Fenerbahçe",
                             "league": "Superliga Turquía",
                             "code": "TUR",
-                            "time": "2026-12-18T12:00:00-05:00",
+                            "time": "2026-12-18 12:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 63,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/9epof71786706471.jpg",
@@ -1294,7 +1248,7 @@
                             "title": "San Francisco 49ers vs Los Angeles Chargers",
                             "league": "NFL",
                             "code": "NFL",
-                            "time": "2026-12-17T20:15:00-05:00",
+                            "time": "2026-12-17 20:15",
                             "timezone": "America/Lima",
                             "agendaOrder": 61,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/myza3n1784760023.jpg",
@@ -1335,16 +1289,6 @@
                                     "referer": "https://portal.app.flow.com.ar",
                                     "origin": "https://portal.app.flow.com.ar",
                                     "userAgent": ""
-                                },
-                                {
-                                    "name": "Prime Video 1",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Damazon1",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
                                 }
                             ],
                             "flagCode": "",
@@ -1486,5 +1430,5 @@
             ]
         }
     ],
-    "updated": "2026-12-17 17:11:43"
+    "updated": "2026-12-17 20:30:37"
 }
