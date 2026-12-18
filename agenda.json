@@ -674,7 +674,7 @@
             "leagues": [
                 {
                     "name": "NBA",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/frdjqy1536585083.png",
                     "image": "",
                     "background": "https://raw.githubusercontent.com/Hirvip5g/Vix/main/assets/ligas_fm/nba.jpg",
                     "events": [
@@ -685,13 +685,13 @@
                             "time": "2026-12-17T19:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 59,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/5m1fh71759233593.jpg",
                             "logo": "",
                             "homeTeam": "Dallas Mavericks",
                             "awayTeam": "Philadelphia 76ers",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -711,7 +711,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602031-philadelphia-76ers-vs-dallas-mavericks"
                         },
                         {
                             "title": "Portland Trail Blazers vs Indiana Pacers",
@@ -720,13 +721,13 @@
                             "time": "2026-12-17T19:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 60,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/gbyxv61759234586.jpg",
                             "logo": "",
                             "homeTeam": "Portland Trail Blazers",
                             "awayTeam": "Indiana Pacers",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -746,7 +747,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602030-indiana-pacers-vs-portland-trail-blazers"
                         },
                         {
                             "title": "Atlanta Hawks vs Denver Nuggets",
@@ -755,13 +757,13 @@
                             "time": "2026-12-17T21:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 62,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/nvvckj1759233851.jpg",
                             "logo": "",
                             "homeTeam": "Atlanta Hawks",
                             "awayTeam": "Denver Nuggets",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -781,7 +783,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602032-denver-nuggets-vs-atlanta-hawks"
                         },
                         {
                             "title": "Utah Jazz vs Boston Celtics",
@@ -790,13 +793,13 @@
                             "time": "2026-12-18 19:30",
                             "timezone": "America/Lima",
                             "agendaOrder": 72,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/k97wld1759233136.jpg",
                             "logo": "",
                             "homeTeam": "Utah Jazz",
                             "awayTeam": "Boston Celtics",
                             "homeLogo": "https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -816,7 +819,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602036-boston-celtics-vs-utah-jazz"
                         },
                         {
                             "title": "Los Angeles Clippers vs Miami Heat",
@@ -825,13 +829,13 @@
                             "time": "2026-12-18 20:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 76,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/zq8uml1759233471.jpg",
                             "logo": "",
                             "homeTeam": "Los Angeles Clippers",
                             "awayTeam": "Miami Heat",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -851,7 +855,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602035-miami-heat-vs-los-angeles-clippers"
                         },
                         {
                             "title": "Oklahoma City Thunder vs Charlotte Hornets",
@@ -860,13 +865,13 @@
                             "time": "2026-12-18T19:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 68,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/cd4cl71759233285.jpg",
                             "logo": "",
                             "homeTeam": "Oklahoma City Thunder",
                             "awayTeam": "Charlotte Hornets",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -886,7 +891,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602034-charlotte-hornets-vs-oklahoma-city-thunder"
                         },
                         {
                             "title": "New York Knicks vs Washington Wizards",
@@ -895,13 +901,13 @@
                             "time": "2026-12-18T19:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 69,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/k5qlx01759234151.jpg",
                             "logo": "",
                             "homeTeam": "New York Knicks",
                             "awayTeam": "Washington Wizards",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -921,7 +927,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602033-washington-wizards-vs-new-york-knicks"
                         },
                         {
                             "title": "Golden State Warriors vs Toronto Raptors",
@@ -930,13 +937,13 @@
                             "time": "2026-12-18T19:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 70,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/tcgat31759233694.jpg",
                             "logo": "",
                             "homeTeam": "Golden State Warriors",
                             "awayTeam": "Toronto Raptors",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -966,7 +973,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602039-toronto-raptors-vs-golden-state-warriors"
                         },
                         {
                             "title": "Cleveland Cavaliers vs Detroit Pistons",
@@ -975,13 +983,13 @@
                             "time": "2026-12-18T19:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 71,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/8x5wch1759234382.jpg",
                             "logo": "",
                             "homeTeam": "Cleveland Cavaliers",
                             "awayTeam": "Detroit Pistons",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -1001,7 +1009,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602038-detroit-pistons-vs-cleveland-cavaliers"
                         },
                         {
                             "title": "Orlando Magic vs Brooklyn Nets",
@@ -1010,13 +1019,13 @@
                             "time": "2026-12-18T19:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 73,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/kzd2ve1759233825.jpg",
                             "logo": "",
                             "homeTeam": "Orlando Magic",
                             "awayTeam": "Brooklyn Nets",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -1036,7 +1045,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602037-brooklyn-nets-vs-orlando-magic"
                         },
                         {
                             "title": "Chicago Bulls vs San Antonio Spurs",
@@ -1080,13 +1090,13 @@
                             "time": "2026-12-18T20:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 75,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/j8om0b1759234504.jpg",
                             "logo": "",
                             "homeTeam": "Phoenix Suns",
                             "awayTeam": "Milwaukee Bucks",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -1106,7 +1116,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602041-milwaukee-bucks-vs-phoenix-suns"
                         },
                         {
                             "title": "Houston Rockets vs Memphis Grizzlies",
@@ -1115,13 +1126,13 @@
                             "time": "2026-12-18T20:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 77,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/b2o8qa1759234677.jpg",
                             "logo": "",
                             "homeTeam": "Houston Rockets",
                             "awayTeam": "Memphis Grizzlies",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -1141,7 +1152,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602040-memphis-grizzlies-vs-houston-rockets"
                         },
                         {
                             "title": "Los Angeles Lakers vs Minnesota Timberwolves",
@@ -1150,13 +1162,13 @@
                             "time": "2026-12-18T20:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 78,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/gvh1cr1759233088.jpg",
                             "logo": "",
                             "homeTeam": "Los Angeles Lakers",
                             "awayTeam": "Minnesota Timberwolves",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -1176,7 +1188,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602029-minnesota-timberwolves-vs-los-angeles-lakers"
                         },
                         {
                             "title": "Sacramento Kings vs New Orleans Pelicans",
