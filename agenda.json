@@ -457,6 +457,23 @@
                                     "languages": [],
                                     "customLanguages": "",
                                     "channelLogo": ""
+                                },
+                                {
+                                    "name": "FOX DEPORTES HD",
+                                    "url": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+                                    "type": "clearkey",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": "https://i.ibb.co/qkfX5Wc/FOX-Deportes.png",
+                                    "clearkey": {
+                                        "keyId": "d1a163914db8ffad2c3e94f979896a0d",
+                                        "key": "9728800a3959aafdd5b0bcfbf3768811"
+                                    },
+                                    "referer": "https://www.primevideo.com/",
+                                    "origin": "",
+                                    "userAgent": "AivAndroidPlayer/1.0 (AndroidDevice)"
                                 }
                             ],
                             "flagCode": "",
@@ -562,13 +579,13 @@
                             "time": "2026-12-18T19:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 68,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/cd4cl71759233285.jpg",
+                            "image": "",
                             "logo": "",
                             "homeTeam": "Oklahoma City Thunder",
                             "awayTeam": "Charlotte Hornets",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-                            "imageMode": "banner",
+                            "imageMode": "",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -588,8 +605,7 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602034-charlotte-hornets-vs-oklahoma-city-thunder"
+                            "awayCountryCode": ""
                         },
                         {
                             "title": "New York Knicks vs Washington Wizards",
@@ -598,13 +614,13 @@
                             "time": "2026-12-18T19:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 69,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/k5qlx01759234151.jpg",
+                            "image": "",
                             "logo": "",
                             "homeTeam": "New York Knicks",
                             "awayTeam": "Washington Wizards",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-                            "imageMode": "banner",
+                            "imageMode": "",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -624,8 +640,7 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602033-washington-wizards-vs-new-york-knicks"
+                            "awayCountryCode": ""
                         },
                         {
                             "title": "Golden State Warriors vs Toronto Raptors",
@@ -752,13 +767,13 @@
                             "time": "2026-12-18T20:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 74,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/4yy9z41759234711.jpg",
                             "logo": "",
                             "homeTeam": "Chicago Bulls",
                             "awayTeam": "San Antonio Spurs",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -778,7 +793,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602044-san-antonio-spurs-vs-chicago-bulls"
                         },
                         {
                             "title": "Phoenix Suns vs Milwaukee Bucks",
@@ -886,7 +902,7 @@
                             "flagUrl": "",
                             "homeCountryCode": "",
                             "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602029-minnesota-timberwolves-vs-los-angeles-lakers"
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602042-minnesota-timberwolves-vs-los-angeles-lakers"
                         },
                         {
                             "title": "Sacramento Kings vs New Orleans Pelicans",
@@ -895,13 +911,13 @@
                             "time": "2026-12-18T20:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 79,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/p89q7r1759234231.jpg",
                             "logo": "",
                             "homeTeam": "Sacramento Kings",
                             "awayTeam": "New Orleans Pelicans",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -921,7 +937,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602043-new-orleans-pelicans-vs-sacramento-kings"
                         }
                     ],
                     "flagCode": "",
