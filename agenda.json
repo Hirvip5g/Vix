@@ -584,78 +584,6 @@
                     "background": "https://raw.githubusercontent.com/Hirvip5g/Vix/main/assets/ligas_fm/nba.jpg",
                     "events": [
                         {
-                            "title": "Indiana Pacers vs Los Angeles Lakers",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-21T22:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 19,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/4lrjuy1759234467.jpg",
-                            "logo": "",
-                            "homeTeam": "Indiana Pacers",
-                            "awayTeam": "Los Angeles Lakers",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA League Pass 9",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Dnba9",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602067-los-angeles-lakers-vs-indiana-pacers"
-                        },
-                        {
-                            "title": "Denver Nuggets vs Los Angeles Clippers",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-21T22:30:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 20,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/9uahkb1759234290.jpg",
-                            "logo": "",
-                            "homeTeam": "Denver Nuggets",
-                            "awayTeam": "Los Angeles Clippers",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA League Pass 10",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Dnba10",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602068-los-angeles-clippers-vs-denver-nuggets"
-                        },
-                        {
                             "title": "Toronto Raptors vs Washington Wizards",
                             "league": "NBA",
                             "code": "NBA",
@@ -929,5 +857,5 @@
             ]
         }
     ],
-    "updated": "2026-12-22 00:12:45"
+    "updated": "2026-12-22 12:04:00"
 }
