@@ -12,125 +12,19 @@
                     "background": "https://raw.githubusercontent.com/Hirvip5g/Vix/main/assets/ligas_fm/nba.jpg",
                     "events": [
                         {
-                            "title": "Detroit Pistons vs Atlanta Hawks",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-23 19:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 7,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/437oiu1759233320.jpg",
-                            "logo": "",
-                            "homeTeam": "Detroit Pistons",
-                            "awayTeam": "Atlanta Hawks",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA League Pass 1",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream04.xyz%2Flibre%2Flive1.php%3Fstream%3Dnba1",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602074-atlanta-hawks-vs-detroit-pistons"
-                        },
-                        {
-                            "title": "Charlotte Hornets vs Orlando Magic",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-23T19:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 8,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Charlotte Hornets",
-                            "awayTeam": "Orlando Magic",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
-                            "imageMode": "",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA League Pass 2",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream04.xyz%2Flibre%2Flive1.php%3Fstream%3Dnba2",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
-                            "title": "Cleveland Cavaliers vs Washington Wizards",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-23T19:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 9,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Cleveland Cavaliers",
-                            "awayTeam": "Washington Wizards",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-                            "imageMode": "",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA League Pass 3",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstream04.xyz%2Flibre%2Flive1.php%3Fstream%3Dnba3",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
                             "title": "Portland Trail Blazers vs Boston Celtics",
                             "league": "NBA",
                             "code": "NBA",
-                            "time": "2026-12-23T19:30:00-05:00",
+                            "time": "2026-12-23 19:30",
                             "timezone": "America/Lima",
                             "agendaOrder": 10,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/09affk1759234059.jpg",
+                            "image": "",
                             "logo": "",
                             "homeTeam": "Portland Trail Blazers",
                             "awayTeam": "Boston Celtics",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-                            "imageMode": "banner",
+                            "imageMode": "",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -150,8 +44,7 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602075-boston-celtics-vs-portland-trail-blazers"
+                            "awayCountryCode": ""
                         },
                         {
                             "title": "Chicago Bulls vs Miami Heat",
@@ -196,13 +89,13 @@
                             "time": "2026-12-23T19:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 12,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/8ikrav1759234369.jpg",
+                            "image": "",
                             "logo": "",
                             "homeTeam": "San Antonio Spurs",
                             "awayTeam": "Brooklyn Nets",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
-                            "imageMode": "banner",
+                            "imageMode": "",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -222,8 +115,7 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602076-brooklyn-nets-vs-san-antonio-spurs"
+                            "awayCountryCode": ""
                         },
                         {
                             "title": "Utah Jazz vs New York Knicks",
@@ -688,5 +580,5 @@
             ]
         }
     ],
-    "updated": "2026-12-23 18:18:35"
+    "updated": "2026-12-23 22:09:43"
 }
