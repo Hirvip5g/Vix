@@ -210,59 +210,6 @@
                     "background": "https://raw.githubusercontent.com/Hirvip5g/Vix/main/assets/ligas_fm/nfl.jpg",
                     "events": [
                         {
-                            "title": "Houston Texans vs Philadelphia Eagles",
-                            "league": "NFL",
-                            "code": "NFL",
-                            "time": "2026-12-24 20:15",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 2,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/hhypb71784760046.jpg",
-                            "logo": "",
-                            "homeTeam": "Houston Texans",
-                            "awayTeam": "Philadelphia Eagles",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "ESPN 5",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Despn5",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "ESPN 5 AR HD",
-                                    "url": "https://edge-live23-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4Mjk1NjEyIiwic2lwIjoiMTU5LjI2LjEyMi4xNSIsInBhdGgiOiIvY2gvbGl2ZS9jNmVkcy9NVFZfSEQvU0FfTGl2ZV9kYXNoX2VuY18vIiwic2Vzc2lvbl9jZG5faWQiOiIzNTU3ODhjZGNkOGMwNTUxIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM1MyIsInNvdXJjZXMiOls4OF19.X58mwa2AMtIx8A9AJxmW7uoWfzRNzu_WUzJPH48y1oWmGQz_tt4O2TAs_hyf9Z5Kd_NZuEsWUuKfEKbeMK_ucg==/live/c7eds/ESPN4/SA_Live_dash_enc/ESPN4.mpd",
-                                    "type": "clearkey",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://i.imgur.com/eBYBgnn.png",
-                                    "clearkey": {
-                                        "keyId": "cf626de3cadd9bfaf0b85c06aafd2cd0",
-                                        "key": "bc2aa7d9e6354e4979ee62b0ec5595c5"
-                                    },
-                                    "referer": "https://portal.app.flow.com.ar",
-                                    "origin": "https://portal.app.flow.com.ar",
-                                    "userAgent": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2475598-philadelphia-eagles-vs-houston-texans"
-                        },
-                        {
                             "title": "Buffalo Bills vs Denver Broncos",
                             "league": "NFL",
                             "code": "NFL",
@@ -422,5 +369,5 @@
             ]
         }
     ],
-    "updated": "2026-12-24 19:38:43"
+    "updated": "2026-12-25 11:47:47"
 }
