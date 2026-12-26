@@ -1666,7 +1666,7 @@
                 },
                 {
                     "name": "Championship",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/ty5a681688770169.png",
                     "image": "",
                     "background": "https://raw.githubusercontent.com/Hirvip5g/Vix/main/assets/ligas_fm/championship.jpg",
                     "events": [
@@ -1677,13 +1677,13 @@
                             "time": "2026-12-26T07:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 10,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/5slj8y1782468196.jpg",
                             "logo": "",
                             "homeTeam": "Sheffield United",
                             "awayTeam": "Middlesbrough",
                             "homeLogo": "",
                             "awayLogo": "",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -1730,7 +1730,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2501517-sheffield-united-vs-middlesbrough"
                         },
                         {
                             "title": "Blackburn Rovers vs Birmingham City",
@@ -1739,13 +1740,13 @@
                             "time": "2026-12-26T10:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 15,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/92o9r01782468196.jpg",
                             "logo": "",
                             "homeTeam": "Blackburn Rovers",
                             "awayTeam": "Birmingham City",
                             "homeLogo": "",
                             "awayLogo": "",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 130,
                             "extraTime": 0,
                             "status": "",
@@ -1792,7 +1793,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2501518-blackburn-rovers-vs-birmingham-city"
                         }
                     ],
                     "flagCode": "",
