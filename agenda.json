@@ -378,13 +378,13 @@
                             "time": "2026-12-27T18:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 33,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/z2ki8u1759233994.jpg",
                             "logo": "",
                             "homeTeam": "Brooklyn Nets",
                             "awayTeam": "New York Knicks",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -404,7 +404,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602103-new-york-knicks-vs-brooklyn-nets"
                         },
                         {
                             "title": "Milwaukee Bucks vs Orlando Magic",
@@ -413,13 +414,13 @@
                             "time": "2026-12-27T18:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 34,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/k9kbck1759234250.jpg",
                             "logo": "",
                             "homeTeam": "Milwaukee Bucks",
                             "awayTeam": "Orlando Magic",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -439,7 +440,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602104-orlando-magic-vs-milwaukee-bucks"
                         },
                         {
                             "title": "Washington Wizards vs Cleveland Cavaliers",
@@ -1459,13 +1461,13 @@
                             "time": "2026-12-27T20:20:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 41,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/tq8qd11784760066.jpg",
                             "logo": "",
                             "homeTeam": "Jacksonville Jaguars",
                             "awayTeam": "Dallas Cowboys",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -1587,7 +1589,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2475608-dallas-cowboys-vs-jacksonville-jaguars"
                         }
                     ],
                     "flagCode": "",
