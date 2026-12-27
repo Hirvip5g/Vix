@@ -558,13 +558,13 @@
                             "time": "2026-12-27T19:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 38,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/qgk3oa1759233346.jpg",
                             "logo": "",
                             "homeTeam": "Atlanta Hawks",
                             "awayTeam": "San Antonio Spurs",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -584,7 +584,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602107-san-antonio-spurs-vs-atlanta-hawks"
                         },
                         {
                             "title": "Indiana Pacers vs Denver Nuggets",
@@ -593,13 +594,13 @@
                             "time": "2026-12-27T20:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 39,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/zoq95q1759233206.jpg",
                             "logo": "",
                             "homeTeam": "Indiana Pacers",
                             "awayTeam": "Denver Nuggets",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -619,7 +620,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602108-denver-nuggets-vs-indiana-pacers"
                         },
                         {
                             "title": "Minnesota Timberwolves vs Golden State Warriors",
