@@ -630,13 +630,13 @@
                             "time": "2026-12-27T20:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 42,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/ohgc0z1759234539.jpg",
                             "logo": "",
                             "homeTeam": "Minnesota Timberwolves",
                             "awayTeam": "Golden State Warriors",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -656,7 +656,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602109-golden-state-warriors-vs-minnesota-timberwolves"
                         },
                         {
                             "title": "Philadelphia 76ers vs Los Angeles Clippers",
