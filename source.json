@@ -335,9 +335,9 @@
         "url": "https://www.thesportsdb.com/league/4902-dutch-knvb-cup",
         "aliases": ["Dutch KNVB Cup"]
     },
-    "demo": {
-        "url": "demo",
-        "aliases": ["demo"]
+    "Top 14": {
+        "url": "https://www.thesportsdb.com/league/4430-french-top-14",
+        "aliases": ["French Top 14"]
     },
     "demo": {
         "url": "demo",
