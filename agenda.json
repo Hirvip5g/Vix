@@ -2845,7 +2845,7 @@
                 },
                 {
                     "name": "Top 14",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/xrsqtw1452903237.png",
                     "image": "",
                     "background": "",
                     "events": [
@@ -3037,7 +3037,7 @@
             "leagues": [
                 {
                     "name": "Top 14",
-                    "logo": "",
+                    "logo": "https://r2.thesportsdb.com/images/media/league/badge/xrsqtw1452903237.png",
                     "flagCode": "",
                     "flagUrl": "",
                     "image": "",
@@ -3050,13 +3050,13 @@
                             "time": "2026-12-27 08:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 20,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/103zsu1662124887.jpg",
                             "logo": "",
                             "homeTeam": "Section Paloise",
                             "awayTeam": "ASM Clermont",
                             "homeLogo": "",
                             "awayLogo": "",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 120,
                             "extraTime": 0,
                             "status": "",
@@ -3124,7 +3124,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2550454-section-paloise-vs-asm-clermont-auvergne"
                         }
                     ],
                     "leagueId": ""
