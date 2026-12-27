@@ -378,13 +378,13 @@
                             "time": "2026-12-27T21:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 41,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/6yda5t1759234147.jpg",
                             "logo": "",
                             "homeTeam": "Philadelphia 76ers",
                             "awayTeam": "Los Angeles Clippers",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -404,7 +404,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602110-los-angeles-clippers-vs-philadelphia-76ers"
                         },
                         {
                             "title": "Memphis Grizzlies vs Los Angeles Lakers",
@@ -413,13 +414,13 @@
                             "time": "2026-12-27T21:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 42,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/f7xut91759233792.jpg",
                             "logo": "",
                             "homeTeam": "Memphis Grizzlies",
                             "awayTeam": "Los Angeles Lakers",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -439,7 +440,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602111-los-angeles-lakers-vs-memphis-grizzlies"
                         },
                         {
                             "title": "New Orleans Pelicans vs Toronto Raptors",
@@ -448,13 +450,13 @@
                             "time": "2026-12-28T19:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 49,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/1zpf2c1759234680.jpg",
                             "logo": "",
                             "homeTeam": "New Orleans Pelicans",
                             "awayTeam": "Toronto Raptors",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -474,7 +476,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602112-toronto-raptors-vs-new-orleans-pelicans"
                         },
                         {
                             "title": "Cleveland Cavaliers vs Boston Celtics",
@@ -483,13 +486,13 @@
                             "time": "2026-12-28T20:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 50,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/mjuy3f1759233076.jpg",
                             "logo": "",
                             "homeTeam": "Cleveland Cavaliers",
                             "awayTeam": "Boston Celtics",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -509,7 +512,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602113-boston-celtics-vs-cleveland-cavaliers"
                         },
                         {
                             "title": "Golden State Warriors vs Phoenix Suns",
@@ -518,13 +522,13 @@
                             "time": "2026-12-28T21:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 53,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/zpu2c41759234186.jpg",
                             "logo": "",
                             "homeTeam": "Golden State Warriors",
                             "awayTeam": "Phoenix Suns",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -544,7 +548,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602114-phoenix-suns-vs-golden-state-warriors"
                         },
                         {
                             "title": "Minnesota Timberwolves vs Denver Nuggets",
@@ -553,13 +558,13 @@
                             "time": "2026-12-28T22:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 54,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/ylelzb1759234401.jpg",
                             "logo": "",
                             "homeTeam": "Minnesota Timberwolves",
                             "awayTeam": "Denver Nuggets",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -579,7 +584,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602115-denver-nuggets-vs-minnesota-timberwolves"
                         }
                     ],
                     "flagCode": "",
@@ -1508,13 +1514,13 @@
                                         "keyId": "606d3b409c063e56b5e2be3ea2226080",
                                         "key": "bc68305fdf7067d9e23785374dedc145"
                                     },
-                                    "referer": "https://gtdtv.gtd.cl/",
+                                    "referer": "https://portal.app.flow.com.ar",
                                     "origin": "https://portal.app.flow.com.ar",
                                     "userAgent": ""
                                 },
                                 {
                                     "name": "ESPN AR HD 60FPS",
-                                    "url": "http://45.134.141.161:2200/ARG/ESPN_ARG_1_HD/index.m3u8",
+                                    "url": "http://181.205.130.194:4000/play/a0fh",
                                     "type": "m3u8",
                                     "quality": "",
                                     "active": true,
@@ -1673,13 +1679,13 @@
                                         "keyId": "606d3b409c063e56b5e2be3ea2226080",
                                         "key": "bc68305fdf7067d9e23785374dedc145"
                                     },
-                                    "referer": "https://gtdtv.gtd.cl/",
+                                    "referer": "https://portal.app.flow.com.ar",
                                     "origin": "https://portal.app.flow.com.ar",
                                     "userAgent": ""
                                 },
                                 {
                                     "name": "ESPN AR HD 60FPS",
-                                    "url": "http://45.134.141.161:2200/ARG/ESPN_ARG_1_HD/index.m3u8",
+                                    "url": "http://181.205.130.194:4000/play/a0fh",
                                     "type": "m3u8",
                                     "quality": "",
                                     "active": true,
