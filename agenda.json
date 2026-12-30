@@ -574,13 +574,13 @@
                             "time": "2026-12-30T21:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 43,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/cwvylg1759234515.jpg",
                             "logo": "",
                             "homeTeam": "New York Knicks",
                             "awayTeam": "Utah Jazz",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/uta.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -600,7 +600,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602129-utah-jazz-vs-new-york-knicks"
                         },
                         {
                             "title": "Houston Rockets vs Golden State Warriors",
@@ -609,13 +610,13 @@
                             "time": "2026-12-30T22:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 44,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/cnng3c1759233415.jpg",
                             "logo": "",
                             "homeTeam": "Houston Rockets",
                             "awayTeam": "Golden State Warriors",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -635,7 +636,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602130-golden-state-warriors-vs-houston-rockets"
                         }
                     ],
                     "flagCode": "",
