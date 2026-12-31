@@ -496,13 +496,13 @@
                             "time": "2026-12-31T20:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 16,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/kss6rx1759233876.jpg",
                             "logo": "",
                             "homeTeam": "Miami Heat",
                             "awayTeam": "Oklahoma City Thunder",
                             "homeLogo": "",
                             "awayLogo": "",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -522,7 +522,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602138-oklahoma-city-thunder-vs-miami-heat"
                         },
                         {
                             "title": "New York Knicks vs Phoenix Suns",
@@ -531,13 +532,13 @@
                             "time": "2026-12-31T21:00:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 18,
-                            "image": "",
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/ltplk31759233852.jpg",
                             "logo": "",
                             "homeTeam": "New York Knicks",
                             "awayTeam": "Phoenix Suns",
                             "homeLogo": "",
                             "awayLogo": "",
-                            "imageMode": "",
+                            "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
                             "status": "",
@@ -557,7 +558,8 @@
                             "flagCode": "",
                             "flagUrl": "",
                             "homeCountryCode": "",
-                            "awayCountryCode": ""
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602139-phoenix-suns-vs-new-york-knicks"
                         }
                     ],
                     "flagCode": "",
