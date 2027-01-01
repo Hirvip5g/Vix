@@ -12,54 +12,18 @@
                     "background": "https://raw.githubusercontent.com/Hirvip5g/Vix/main/assets/ligas_fm/nba.jpg",
                     "events": [
                         {
-                            "title": "San Antonio Spurs vs Charlotte Hornets",
-                            "league": "NBA",
-                            "code": "NBA",
-                            "time": "2026-12-31 13:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 9,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/3lmjye1759234117.jpg",
-                            "logo": "",
-                            "homeTeam": "San Antonio Spurs",
-                            "awayTeam": "Charlotte Hornets",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-                            "imageMode": "banner",
-                            "duration": 180,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "NBA League Pass 1",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Dnba1",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2602131-charlotte-hornets-vs-san-antonio-spurs"
-                        },
-                        {
                             "title": "Milwaukee Bucks vs Atlanta Hawks",
                             "league": "NBA",
                             "code": "NBA",
-                            "time": "2026-12-31T15:00:00-05:00",
+                            "time": "2026-12-31 15:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 10,
                             "image": "https://r2.thesportsdb.com/images/media/event/thumb/hgyq6y1759234544.jpg",
                             "logo": "",
                             "homeTeam": "Milwaukee Bucks",
                             "awayTeam": "Atlanta Hawks",
-                            "homeLogo": "",
-                            "awayLogo": "",
+                            "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+                            "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
                             "imageMode": "banner",
                             "duration": 180,
                             "extraTime": 0,
@@ -353,76 +317,6 @@
             ]
         },
         {
-            "id": "football",
-            "name": "Football",
-            "icon": "⚽",
-            "leagues": [
-                {
-                    "name": "Saudi Pro League",
-                    "logo": "",
-                    "image": "",
-                    "background": "https://raw.githubusercontent.com/Hirvip5g/Vix/main/assets/ligas_fm/saudiproleague.jpg",
-                    "events": [
-                        {
-                            "title": "Al Ittihad vs Al Taawoun",
-                            "league": "Saudi Pro League",
-                            "code": "ARA",
-                            "time": "2026-12-31T12:00:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 8,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Al Ittihad",
-                            "awayTeam": "Al Taawoun",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "FOX Deportes USA",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Dfox_deportes_usa",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "FOX DEPORTES HD",
-                                    "url": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-                                    "type": "clearkey",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://i.ibb.co/qkfX5Wc/FOX-Deportes.png",
-                                    "clearkey": {
-                                        "keyId": "d1a163914db8ffad2c3e94f979896a0d",
-                                        "key": "9728800a3959aafdd5b0bcfbf3768811"
-                                    },
-                                    "referer": "https://www.primevideo.com/",
-                                    "origin": "",
-                                    "userAgent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        }
-                    ],
-                    "flagCode": "",
-                    "flagUrl": "",
-                    "leagueId": "saudiproleague"
-                }
-            ]
-        },
-        {
             "id": "nfl",
             "name": "American Football",
             "icon": "🏈",
@@ -588,5 +482,5 @@
             ]
         }
     ],
-    "updated": "2026-12-31 13:24:11"
+    "updated": "2026-12-31 17:24:42"
 }
