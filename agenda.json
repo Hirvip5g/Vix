@@ -378,92 +378,12 @@
                             "time": "2027-01-01T07:30:00-05:00",
                             "timezone": "America/Lima",
                             "agendaOrder": 11,
-                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/1a7p7w1782468217.jpg",
+                            "image": "",
                             "logo": "",
                             "homeTeam": "Millwall",
                             "awayTeam": "Wolverhampton Wanderers",
                             "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
                             "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
-                            "imageMode": "banner",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "ESPN 5",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Despn5",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "ESPN 5 AR HD",
-                                    "url": "https://edge-live23-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4ODEzOTA4Iiwic2lwIjoiODQuMjMzLjIzNC4xOTkiLCJwYXRoIjoiL2NoL2xpdmUvYzZlZHMvRGlzY292ZXJ5X1NjaWVuY2UvU0FfTGl2ZV9kYXNoX2VuY18vIiwic2Vzc2lvbl9jZG5faWQiOiJiNDhjNjNhNjhlOGNkYmJkIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xODEuMTIuMzYuMTUwIiwiYXVkIjoiMzUzIiwic291cmNlcyI6Wzg4XX0=.Vb0WPfWTgLjnTy05z4ah61Xcg2yuCUSJbBbmKodPlSRSEJdo6vSrFB88gHQtb9oW2ONLHXOraR6K2sl7YLIkcQ==/live/c7eds/ESPN4/SA_Live_dash_enc/ESPN4.mpd",
-                                    "type": "clearkey",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://i.imgur.com/eBYBgnn.png",
-                                    "clearkey": {
-                                        "keyId": "cf626de3cadd9bfaf0b85c06aafd2cd0",
-                                        "key": "bc2aa7d9e6354e4979ee62b0ec5595c5"
-                                    },
-                                    "referer": "https://portal.app.flow.com.ar",
-                                    "origin": "https://portal.app.flow.com.ar",
-                                    "userAgent": ""
-                                },
-                                {
-                                    "name": "FOX Sports 1 AR",
-                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Dfox1ar",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "FOX Sports HD",
-                                    "url": "https://edge-live23-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4ODEzOTA4Iiwic2lwIjoiODQuMjMzLjIzNC4xOTkiLCJwYXRoIjoiL2NoL2xpdmUvYzZlZHMvRGlzY292ZXJ5X1NjaWVuY2UvU0FfTGl2ZV9kYXNoX2VuY18vIiwic2Vzc2lvbl9jZG5faWQiOiJiNDhjNjNhNjhlOGNkYmJkIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xODEuMTIuMzYuMTUwIiwiYXVkIjoiMzUzIiwic291cmNlcyI6Wzg4XX0=.Vb0WPfWTgLjnTy05z4ah61Xcg2yuCUSJbBbmKodPlSRSEJdo6vSrFB88gHQtb9oW2ONLHXOraR6K2sl7YLIkcQ==/live/c3eds/FoxSports/SA_Live_dash_enc/FoxSports.mpd",
-                                    "type": "clearkey",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/fox-sports-ar.png",
-                                    "clearkey": {
-                                        "keyId": "37730b00a5f92084c47a8129e84559f3",
-                                        "key": "a2e20a45a057ff4e7c0bc2ad49e6f3e5"
-                                    },
-                                    "referer": "https://portal.app.flow.com.ar",
-                                    "origin": "https://portal.app.flow.com.ar",
-                                    "userAgent": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": "",
-                            "sourceEventUrl": "https://www.thesportsdb.com/event/2501542-millwall-vs-wolverhampton-wanderers"
-                        },
-                        {
-                            "title": "Burnley vs Sheffield United",
-                            "league": "Championship",
-                            "code": "ENG",
-                            "time": "2027-01-01T12:30:00-05:00",
-                            "timezone": "America/Lima",
-                            "agendaOrder": 13,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "Burnley",
-                            "awayTeam": "Sheffield United",
-                            "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
-                            "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
                             "imageMode": "",
                             "duration": 130,
                             "extraTime": 0,
@@ -529,6 +449,86 @@
                             "flagUrl": "",
                             "homeCountryCode": "",
                             "awayCountryCode": ""
+                        },
+                        {
+                            "title": "Burnley vs Sheffield United",
+                            "league": "Championship",
+                            "code": "ENG",
+                            "time": "2027-01-01T12:30:00-05:00",
+                            "timezone": "America/Lima",
+                            "agendaOrder": 13,
+                            "image": "https://r2.thesportsdb.com/images/media/event/thumb/lo5wi81782468214.jpg",
+                            "logo": "",
+                            "homeTeam": "Burnley",
+                            "awayTeam": "Sheffield United",
+                            "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
+                            "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
+                            "imageMode": "banner",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "ESPN 5",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Despn5",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "ESPN 5 AR HD",
+                                    "url": "https://edge-live23-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4ODEzOTA4Iiwic2lwIjoiODQuMjMzLjIzNC4xOTkiLCJwYXRoIjoiL2NoL2xpdmUvYzZlZHMvRGlzY292ZXJ5X1NjaWVuY2UvU0FfTGl2ZV9kYXNoX2VuY18vIiwic2Vzc2lvbl9jZG5faWQiOiJiNDhjNjNhNjhlOGNkYmJkIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xODEuMTIuMzYuMTUwIiwiYXVkIjoiMzUzIiwic291cmNlcyI6Wzg4XX0=.Vb0WPfWTgLjnTy05z4ah61Xcg2yuCUSJbBbmKodPlSRSEJdo6vSrFB88gHQtb9oW2ONLHXOraR6K2sl7YLIkcQ==/live/c7eds/ESPN4/SA_Live_dash_enc/ESPN4.mpd",
+                                    "type": "clearkey",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": "https://i.imgur.com/eBYBgnn.png",
+                                    "clearkey": {
+                                        "keyId": "cf626de3cadd9bfaf0b85c06aafd2cd0",
+                                        "key": "bc2aa7d9e6354e4979ee62b0ec5595c5"
+                                    },
+                                    "referer": "https://portal.app.flow.com.ar",
+                                    "origin": "https://portal.app.flow.com.ar",
+                                    "userAgent": ""
+                                },
+                                {
+                                    "name": "FOX Sports 1 AR",
+                                    "url": "https://pruevon.blogspot.com/2026/04/embedc.html?r=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Dfox1ar",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "FOX Sports HD",
+                                    "url": "https://edge-live23-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4ODEzOTA4Iiwic2lwIjoiODQuMjMzLjIzNC4xOTkiLCJwYXRoIjoiL2NoL2xpdmUvYzZlZHMvRGlzY292ZXJ5X1NjaWVuY2UvU0FfTGl2ZV9kYXNoX2VuY18vIiwic2Vzc2lvbl9jZG5faWQiOiJiNDhjNjNhNjhlOGNkYmJkIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xODEuMTIuMzYuMTUwIiwiYXVkIjoiMzUzIiwic291cmNlcyI6Wzg4XX0=.Vb0WPfWTgLjnTy05z4ah61Xcg2yuCUSJbBbmKodPlSRSEJdo6vSrFB88gHQtb9oW2ONLHXOraR6K2sl7YLIkcQ==/live/c3eds/FoxSports/SA_Live_dash_enc/FoxSports.mpd",
+                                    "type": "clearkey",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/fox-sports-ar.png",
+                                    "clearkey": {
+                                        "keyId": "37730b00a5f92084c47a8129e84559f3",
+                                        "key": "a2e20a45a057ff4e7c0bc2ad49e6f3e5"
+                                    },
+                                    "referer": "https://portal.app.flow.com.ar",
+                                    "origin": "https://portal.app.flow.com.ar",
+                                    "userAgent": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": "",
+                            "sourceEventUrl": "https://www.thesportsdb.com/event/2501539-burnley-vs-sheffield-united"
                         }
                     ],
                     "flagCode": "",
